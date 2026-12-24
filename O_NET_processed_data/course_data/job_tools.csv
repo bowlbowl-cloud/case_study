@@ -1,0 +1,56 @@
+﻿JD ID,O*NET-SOC Code,Direction_ZH,Evidence,Source URL,Mention,Tool Key,Origin,Workplace Example,In Demand,Comparison,Course IDs
+JD001,15-1252.00,开发,精通JAVA开发，熟悉JAVA的核心语法，熟悉面向对象的设计方法，熟悉J2EE框架相关技术知识,https://www.zhaopin.com/jobdetail/CC120160390J40821379216.htm,JAVA,oracle java,O*NET,Oracle Java,Y,高需求,SE2321
+JD001,15-1252.00,开发,精通JAVA开发，熟悉JAVA的核心语法，熟悉面向对象的设计方法，熟悉J2EE框架相关技术知识,https://www.zhaopin.com/jobdetail/CC120160390J40821379216.htm,J2EE,oracle java 2 platform enterprise edition j2ee,O*NET,Oracle Java 2 Platform Enterprise Edition J2EE,N,列出但未标高需求,
+JD002,15-1252.00,开发,参与后端业务模块的需求分析与代码实现，基于Spring/SpringBoot框架完成接口开发与功能落地,https://www.zhaopin.com/jobdetail/CC120160390J40571552516.htm,Spring,spring framework,O*NET,Spring Framework,Y,高需求,
+JD002,15-1252.00,开发,参与后端业务模块的需求分析与代码实现，基于Spring/SpringBoot框架完成接口开发与功能落地,https://www.zhaopin.com/jobdetail/CC120160390J40571552516.htm,SpringBoot,spring boot,O*NET,Spring Boot,Y,高需求,
+JD003,15-1252.00,开发,经验：0-2 年 Java 后端开发经验，优秀应届生可投，实习经历丰富的优先,https://www.zhaopin.com/jobdetail/CC302402110J40961504502.htm,Java,oracle java,O*NET,Oracle Java,Y,高需求,SE2321
+JD004,15-1254.00,开发,熟悉Vue等主流前端框架，掌握HTML、CSS、JavaScript基础语法及前端工程化基础,https://www.zhaopin.com/jobdetail/CC279909730J40888387505.htm,Vue,vue.js,O*NET,Vue.js,Y,高需求,
+JD004,15-1254.00,开发,熟悉Vue等主流前端框架，掌握HTML、CSS、JavaScript基础语法及前端工程化基础,https://www.zhaopin.com/jobdetail/CC279909730J40888387505.htm,HTML,hypertext markup language html,O*NET,Hypertext markup language HTML,Y,高需求,
+JD004,15-1254.00,开发,熟悉Vue等主流前端框架，掌握HTML、CSS、JavaScript基础语法及前端工程化基础,https://www.zhaopin.com/jobdetail/CC279909730J40888387505.htm,CSS,cascading style sheets css,O*NET,Cascading style sheets CSS,Y,高需求,
+JD004,15-1254.00,开发,熟悉Vue等主流前端框架，掌握HTML、CSS、JavaScript基础语法及前端工程化基础,https://www.zhaopin.com/jobdetail/CC279909730J40888387505.htm,JavaScript,javascript,O*NET,JavaScript,Y,高需求,SE2321
+JD005,15-1254.00,开发,运用Vue3+TypeScript技术栈实现高质量代码产出，确保项目可维护性和扩展性,https://www.zhaopin.com/jobdetail/CC157088920J40717023016.htm,Vue3,vue.js,O*NET,Vue.js,Y,高需求,
+JD005,15-1254.00,开发,运用Vue3+TypeScript技术栈实现高质量代码产出，确保项目可维护性和扩展性,https://www.zhaopin.com/jobdetail/CC157088920J40717023016.htm,TypeScript,typescript,O*NET,TypeScript,Y,高需求,
+JD007,15-2051.01,数据,"至少熟悉一种数据库，熟练运用SQL,有丰富的数据分析、挖掘、清洗和建模经验，熟练使用增删改查、多表关联",https://www.zhaopin.com/jobdetail/CC000544460J40829831716.htm,SQL,structured query language sql,O*NET,Structured query language SQL,Y,高需求,"AI3613,CS3319,SE2321"
+JD008,15-2051.01,数据,数据采集与清洗：通过Excel/SQL/Python等工具，从业务系统、数据中台、数据库等渠道提取数据,https://www.zhaopin.com/jobdetail/CC000374740J40758228906.htm,Excel,microsoft excel,O*NET,Microsoft Excel,Y,高需求,
+JD008,15-2051.01,数据,数据采集与清洗：通过Excel/SQL/Python等工具，从业务系统、数据中台、数据库等渠道提取数据,https://www.zhaopin.com/jobdetail/CC000374740J40758228906.htm,SQL,structured query language sql,O*NET,Structured query language SQL,Y,高需求,"AI3613,CS3319,SE2321"
+JD008,15-2051.01,数据,数据采集与清洗：通过Excel/SQL/Python等工具，从业务系统、数据中台、数据库等渠道提取数据,https://www.zhaopin.com/jobdetail/CC000374740J40758228906.htm,Python,python,O*NET,Python,Y,高需求,CS3319
+JD009,15-1243.01,数据,参与数仓建模，开发维护 Hive、Spark、Flink 等数据任务,https://www.zhaopin.com/jobdetail/CC508365830J40906712513.htm,Hive,apache hive,O*NET,Apache Hive,N,列出但未标高需求,
+JD009,15-1243.01,数据,参与数仓建模，开发维护 Hive、Spark、Flink 等数据任务,https://www.zhaopin.com/jobdetail/CC508365830J40906712513.htm,Spark,apache spark,O*NET,Apache Spark,N,列出但未标高需求,
+JD009,15-1243.01,数据,参与数仓建模，开发维护 Hive、Spark、Flink 等数据任务,https://www.zhaopin.com/jobdetail/CC508365830J40906712513.htm,Flink,LOCAL-07,Local,Flink,NA,词表外,
+JD010,15-1243.01,数据,基于Hadoop生态及Flink/Spark等计算引擎，开发海量数据的ETL流程，支撑业务数据分析与决策,https://www.zhaopin.com/jobdetail/CC000544460J40845303216.htm,Hadoop,apache hadoop,O*NET,Apache Hadoop,N,列出但未标高需求,CS4302
+JD010,15-1243.01,数据,基于Hadoop生态及Flink/Spark等计算引擎，开发海量数据的ETL流程，支撑业务数据分析与决策,https://www.zhaopin.com/jobdetail/CC000544460J40845303216.htm,Flink,LOCAL-07,Local,Flink,NA,词表外,
+JD010,15-1243.01,数据,基于Hadoop生态及Flink/Spark等计算引擎，开发海量数据的ETL流程，支撑业务数据分析与决策,https://www.zhaopin.com/jobdetail/CC000544460J40845303216.htm,Spark,apache spark,O*NET,Apache Spark,N,列出但未标高需求,
+JD011,15-1244.00,系统分析与运维,负责公司Linux系统的部署、监控及日常维护,https://www.zhaopin.com/jobdetail/CC329610210J40865535710.htm,Linux,linux,O*NET,Linux,Y,高需求,SE3355
+JD012,15-1244.00,系统分析与运维,熟悉数据库（mysql），能够输出增删改查脚本,https://www.zhaopin.com/jobdetail/CC000544460J40802191116.htm,mysql,mysql,O*NET,MySQL,N,列出但未标高需求,SE3353
+JD013,15-1244.00,系统分析与运维,熟练掌握Linux操作系统、Shell脚本、基础Python脚本、SSH远程运维、反向代理及进程管理,https://www.zhaopin.com/jobdetail/CC870324590J41034940204.htm,Linux,linux,O*NET,Linux,Y,高需求,SE3355
+JD013,15-1244.00,系统分析与运维,熟练掌握Linux操作系统、Shell脚本、基础Python脚本、SSH远程运维、反向代理及进程管理,https://www.zhaopin.com/jobdetail/CC870324590J41034940204.htm,Shell,shell script,O*NET,Shell script,N,列出但未标高需求,
+JD013,15-1244.00,系统分析与运维,熟练掌握Linux操作系统、Shell脚本、基础Python脚本、SSH远程运维、反向代理及进程管理,https://www.zhaopin.com/jobdetail/CC870324590J41034940204.htm,Python,python,O*NET,Python,Y,高需求,CS3319
+JD013,15-1244.00,系统分析与运维,熟练掌握Linux操作系统、Shell脚本、基础Python脚本、SSH远程运维、反向代理及进程管理,https://www.zhaopin.com/jobdetail/CC870324590J41034940204.htm,SSH,secure shell ssh software,O*NET,Secure shell SSH software,N,列出但未标高需求,
+JD014,15-1242.00,数据库,负责基于PostgreSQL的飞象数据库/飞象数据仓库的日常运维：安装部署、巡检、备份/恢复,https://www.zhaopin.com/jobdetail/CCL1447754770J40422808410.htm,PostgreSQL,postgresql,O*NET,PostgreSQL,Y,高需求,
+JD015,15-1242.00,数据库,精通Oracle、MySQL或信创数据库，熟悉Hadoop、Spark、Hive 等大数据技术栈,https://www.zhaopin.com/jobdetail/CC000460290J40899603212.htm,Oracle,oracle database,O*NET,Oracle Database,Y,高需求,
+JD015,15-1242.00,数据库,精通Oracle、MySQL或信创数据库，熟悉Hadoop、Spark、Hive 等大数据技术栈,https://www.zhaopin.com/jobdetail/CC000460290J40899603212.htm,MySQL,mysql,O*NET,MySQL,Y,高需求,SE3353
+JD015,15-1242.00,数据库,精通Oracle、MySQL或信创数据库，熟悉Hadoop、Spark、Hive 等大数据技术栈,https://www.zhaopin.com/jobdetail/CC000460290J40899603212.htm,Hadoop,apache hadoop,O*NET,Apache Hadoop,Y,高需求,CS4302
+JD015,15-1242.00,数据库,精通Oracle、MySQL或信创数据库，熟悉Hadoop、Spark、Hive 等大数据技术栈,https://www.zhaopin.com/jobdetail/CC000460290J40899603212.htm,Spark,apache spark,O*NET,Apache Spark,N,列出但未标高需求,
+JD015,15-1242.00,数据库,精通Oracle、MySQL或信创数据库，熟悉Hadoop、Spark、Hive 等大数据技术栈,https://www.zhaopin.com/jobdetail/CC000460290J40899603212.htm,Hive,apache hive,O*NET,Apache Hive,N,列出但未标高需求,
+JD016,15-1242.00,数据库,负责主流数据库（Oracle、MySQL、PostgreSQL、SQL Server、达梦、人大金仓等）,https://www.zhaopin.com/jobdetail/CCL1379820210J40919352012.htm,Oracle,oracle database,O*NET,Oracle Database,Y,高需求,
+JD016,15-1242.00,数据库,负责主流数据库（Oracle、MySQL、PostgreSQL、SQL Server、达梦、人大金仓等）,https://www.zhaopin.com/jobdetail/CCL1379820210J40919352012.htm,MySQL,mysql,O*NET,MySQL,Y,高需求,SE3353
+JD016,15-1242.00,数据库,负责主流数据库（Oracle、MySQL、PostgreSQL、SQL Server、达梦、人大金仓等）,https://www.zhaopin.com/jobdetail/CCL1379820210J40919352012.htm,PostgreSQL,postgresql,O*NET,PostgreSQL,Y,高需求,
+JD016,15-1242.00,数据库,负责主流数据库（Oracle、MySQL、PostgreSQL、SQL Server、达梦、人大金仓等）,https://www.zhaopin.com/jobdetail/CCL1379820210J40919352012.htm,SQL Server,microsoft sql server,O*NET,Microsoft SQL Server,Y,高需求,
+JD016,15-1242.00,数据库,负责主流数据库（Oracle、MySQL、PostgreSQL、SQL Server、达梦、人大金仓等）,https://www.zhaopin.com/jobdetail/CCL1379820210J40919352012.htm,达梦,LOCAL-08,Local,达梦,NA,词表外,
+JD016,15-1242.00,数据库,负责主流数据库（Oracle、MySQL、PostgreSQL、SQL Server、达梦、人大金仓等）,https://www.zhaopin.com/jobdetail/CCL1379820210J40919352012.htm,人大金仓,LOCAL-09,Local,人大金仓,NA,词表外,
+JD021,15-1253.00,测试,基于Java/Python技术栈搭建自动化测试框架，提升测试覆盖度与执行效率,https://www.zhaopin.com/jobdetail/CC000544460J40792842016.htm,Java,oracle java,O*NET,Oracle Java,Y,高需求,SE2321
+JD021,15-1253.00,测试,基于Java/Python技术栈搭建自动化测试框架，提升测试覆盖度与执行效率,https://www.zhaopin.com/jobdetail/CC000544460J40792842016.htm,Python,python,O*NET,Python,Y,高需求,CS3319
+JD024,15-1299.05,安全,负责设计和维护公司网络安全架构，实施访问控制措施，部署和配置安全技术与工具（如防火墙、IDS/IPS）,https://www.zhaopin.com/jobdetail/CC000322970J40997091802.htm,防火墙,firewall software,O*NET,Firewall software,Y,高需求,
+JD024,15-1299.05,安全,负责设计和维护公司网络安全架构，实施访问控制措施，部署和配置安全技术与工具（如防火墙、IDS/IPS）,https://www.zhaopin.com/jobdetail/CC000322970J40997091802.htm,IDS,intrusion detection system ids,O*NET,Intrusion detection system IDS,N,列出但未标高需求,
+JD024,15-1299.05,安全,负责设计和维护公司网络安全架构，实施访问控制措施，部署和配置安全技术与工具（如防火墙、IDS/IPS）,https://www.zhaopin.com/jobdetail/CC000322970J40997091802.htm,IPS,intrusion prevention system ips,O*NET,Intrusion prevention system IPS,NA,该职业未列出,
+JD026,15-2051.00,数据,基于遥操作或数采套件收集训练数据，利用 PyTorch 框架构建、训练和评估深度学习模型,https://www.zhaopin.com/jobdetail/CCL1498207480J40920091115.htm,PyTorch,pytorch,O*NET,PyTorch,Y,高需求,
+JD027,15-2051.00,数据,必须熟练使用 PyTorch,https://www.zhaopin.com/jobdetail/CC000145900J40870789701.htm,PyTorch,pytorch,O*NET,PyTorch,Y,高需求,
+JD028,15-2051.00,数据,精通Python/C++，熟练使用PyTorch/TensorFlow框架等工具库,https://www.zhaopin.com/jobdetail/CC120143600J40861077815.htm,Python,python,O*NET,Python,Y,高需求,CS3319
+JD028,15-2051.00,数据,精通Python/C++，熟练使用PyTorch/TensorFlow框架等工具库,https://www.zhaopin.com/jobdetail/CC120143600J40861077815.htm,C++,c++,O*NET,C++,Y,高需求,CS1501
+JD028,15-2051.00,数据,精通Python/C++，熟练使用PyTorch/TensorFlow框架等工具库,https://www.zhaopin.com/jobdetail/CC120143600J40861077815.htm,PyTorch,pytorch,O*NET,PyTorch,Y,高需求,
+JD028,15-2051.00,数据,精通Python/C++，熟练使用PyTorch/TensorFlow框架等工具库,https://www.zhaopin.com/jobdetail/CC120143600J40861077815.htm,TensorFlow,tensorflow,O*NET,TensorFlow,Y,高需求,
+JD029,15-1253.00,测试,硬性开发能力： 熟练使用 Python、Java 或其他主流编程语言，具备扎实的编码功底,https://www.zhaopin.com/jobdetail/CC000638920J40867051914.htm,Python,python,O*NET,Python,Y,高需求,CS3319
+JD029,15-1253.00,测试,硬性开发能力： 熟练使用 Python、Java 或其他主流编程语言，具备扎实的编码功底,https://www.zhaopin.com/jobdetail/CC000638920J40867051914.htm,Java,oracle java,O*NET,Oracle Java,Y,高需求,SE2321
+JD030,15-1252.00,开发,熟悉Python编程语言，掌握常用开发框架和工具,https://www.zhaopin.com/jobdetail/CCL1480117890J40878124505.htm,Python,python,O*NET,Python,Y,高需求,CS3319
+JD031,15-1299.05,安全,协助搭建基础安全防护体系，参与防火墙、WAF等安全设备的配置与日常维护,https://www.zhaopin.com/jobdetail/CCL1510209320J40847140701.htm,防火墙,firewall software,O*NET,Firewall software,Y,高需求,
+JD031,15-1299.05,安全,协助搭建基础安全防护体系，参与防火墙、WAF等安全设备的配置与日常维护,https://www.zhaopin.com/jobdetail/CCL1510209320J40847140701.htm,WAF,LOCAL-10,Local,WAF,NA,词表外,

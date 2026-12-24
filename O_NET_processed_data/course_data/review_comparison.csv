@@ -1,0 +1,65 @@
+﻿Course ID,Element ID,Comparison,Rationale,Decision,Reason,Reviewer,Course Name,Status,Source,Evidence,Locator,Source URL
+AI3613,2.B.3.e,待独立标注,学习查询语言表达,,,,数据库原理,课程组材料,课程组,SQL: Part (I)…Design Theory (I)…Query Processing (I)…Query Optimization,2024 春，3 月至 5 月讲授安排,https://basics.sjtu.edu.cn/~qyin/teaching/db2024/index.html
+AI3613,2.B.4.g,待独立标注,分析查询执行与优化的关系,,,,数据库原理,课程组材料,课程组,SQL: Part (I)…Design Theory (I)…Query Processing (I)…Query Optimization,2024 春，3 月至 5 月讲授安排,https://basics.sjtu.edu.cn/~qyin/teaching/db2024/index.html
+CS0501,2.B.2.i,待独立标注,结合问题选择并实现数据结构,,,,数据结构,补充材料待核,校方同名,要求学生搭建属于自己的数据结构代码库…利用不同数据结构解决各种问题,教学内容及课下作业,https://jhc.sjtu.edu.cn/courses/2021/1013/36.html
+CS0501,2.B.3.e,待独立标注,实现代码库,,,,数据结构,补充材料待核,校方同名,要求学生搭建属于自己的数据结构代码库…利用不同数据结构解决各种问题,教学内容及课下作业,https://jhc.sjtu.edu.cn/courses/2021/1013/36.html
+CS1501,2.B.3.e,待独立标注,编写程序逻辑,,,,程序设计思想与方法（C++）,课程组材料,课程组,"loop, function, pointer, and class…employs C++ as the primary language",课程简介,https://jhc.sjtu.edu.cn/courses/2021/1111/41.html
+CS2501,2.A.1.e,待独立标注,将图转为矩阵,,,,离散数学,课程组材料,课程组,数理逻辑部分测验…邻接矩阵、关联矩阵,2025 秋 CS2501-02，测验与图论作业,https://aisigsjtu.github.io/CS2501-02/
+CS2501,2.A.2.a,待独立标注,检验逻辑推导,,,,离散数学,课程组材料,课程组,数理逻辑部分测验…邻接矩阵、关联矩阵,2025 秋 CS2501-02，测验与图论作业,https://aisigsjtu.github.io/CS2501-02/
+CS3312,2.A.2.a,待独立标注,辨析威胁及防护机制,,,,计算机系统安全,课程组材料,课程组,从计算机系统的底层原理出发观察和刨析安全问题…系统架构的安全机制与威胁,GoSecStar，课程简介,https://gosec.sjtu.edu.cn/gosecstar
+CS3312,2.B.4.g,待独立标注,分析架构与安全的关系,,,,计算机系统安全,课程组材料,课程组,从计算机系统的底层原理出发观察和刨析安全问题…系统架构的安全机制与威胁,GoSecStar，课程简介,https://gosec.sjtu.edu.cn/gosecstar
+CS3316,2.A.1.e,待独立标注,计算价值函数,,,,强化学习,补充材料待核,实践记录,policy iteration and value iteration algorithms to find the optimal policy and value function,A1，Policy Iteration & Value Iteration,https://github.com/G-dab/CS3316-Reinforcement-Learning
+CS3316,2.B.4.e,待独立标注,比较动作收益选择策略,,,,强化学习,补充材料待核,实践记录,policy iteration and value iteration algorithms to find the optimal policy and value function,A1，Policy Iteration & Value Iteration,https://github.com/G-dab/CS3316-Reinforcement-Learning
+CS3319,2.A.1.e,待独立标注,计算相关与回归,,,,数据科学基础,课程组材料,课程组,相关分析、回归分析…假设与推理…强调动手实践能力的培养…Python编程、数据库及SQL语言,2026–27 秋，教师主页课程介绍,https://faculty.sjtu.edu.cn/zhengweilong/zh_CN/skxx/597373/content/415964.htm
+CS3319,2.A.2.a,待独立标注,以统计推理判断假设,,,,数据科学基础,课程组材料,课程组,相关分析、回归分析…假设与推理…强调动手实践能力的培养…Python编程、数据库及SQL语言,2026–27 秋，教师主页课程介绍,https://faculty.sjtu.edu.cn/zhengweilong/zh_CN/skxx/597373/content/415964.htm
+CS3319,2.B.3.e,待独立标注,编程分析数据,,,,数据科学基础,课程组材料,课程组,相关分析、回归分析…假设与推理…强调动手实践能力的培养…Python编程、数据库及SQL语言,2026–27 秋，教师主页课程介绍,https://faculty.sjtu.edu.cn/zhengweilong/zh_CN/skxx/597373/content/415964.htm
+CS3324,2.A.1.e,待独立标注,完成二维数学变换,,,,数字图像处理,课程组材料,课程组,二维变换、图像增强、图像复原…要求学生完成几个常见数字图像处理算法及系统的实施,2025–26 秋，教师主页课程介绍,https://faculty.sjtu.edu.cn/zhaiguangtao/zh_CN/skxx/191580/content/406171.htm
+CS3324,2.B.3.e,待独立标注,实现图像处理算法,,,,数字图像处理,课程组材料,课程组,二维变换、图像增强、图像复原…要求学生完成几个常见数字图像处理算法及系统的实施,2025–26 秋，教师主页课程介绍,https://faculty.sjtu.edu.cn/zhaiguangtao/zh_CN/skxx/191580/content/406171.htm
+CS3611,2.B.3.e,待独立标注,完成套接字编程,,,,计算机网络,课程组材料,课程组,"analyze and design protocols and algorithms…getting familiar with Wireshark, Mininet, socket programming",2025 春，Course Description 及 Lab Assignments,https://www.cs.sjtu.edu.cn/~jinhaiming/cs3611sp25/
+CS3611,2.B.4.g,待独立标注,分析协议运行,,,,计算机网络,课程组材料,课程组,"analyze and design protocols and algorithms…getting familiar with Wireshark, Mininet, socket programming",2025 春，Course Description 及 Lab Assignments,https://www.cs.sjtu.edu.cn/~jinhaiming/cs3611sp25/
+CS4302,2.B.3.e,待独立标注,开发并行程序,,,,并行与分布式程序设计,课程组材料,课程组,MPI程序设计、OpenMP程序设计、Pthread程序设计、CUDA程序设计、Hadoop分布式程序设计…并行体系结构,2023–24 秋，教师主页课程介绍,https://faculty.sjtu.edu.cn/songzhuoran/zh_CN/skxx/579854/content/386507.htm
+CS4302,2.B.4.g,待独立标注,分析编程方法与体系结构的匹配,,,,并行与分布式程序设计,课程组材料,课程组,MPI程序设计、OpenMP程序设计、Pthread程序设计、CUDA程序设计、Hadoop分布式程序设计…并行体系结构,2023–24 秋，教师主页课程介绍,https://faculty.sjtu.edu.cn/songzhuoran/zh_CN/skxx/579854/content/386507.htm
+EST2501,2.A.1.c,待独立标注,形成技术论文,,,,数字电子技术,补充材料待核,校方同名,培养学生分析和解决电路与电子技术的基本能力…6人一组，应用数字电路有关知识，完成一篇论文,旧版 EI205，教学目标、教学内容表首行,https://bjwb.seiee.sjtu.edu.cn/bkjwb/info/13322.htm
+EST2501,2.B.1.b,待独立标注,分组完成共同成果,,,,数字电子技术,补充材料待核,校方同名,培养学生分析和解决电路与电子技术的基本能力…6人一组，应用数字电路有关知识，完成一篇论文,旧版 EI205，教学目标、教学内容表首行,https://bjwb.seiee.sjtu.edu.cn/bkjwb/info/13322.htm
+EST2501,2.B.2.i,待独立标注,分析电路问题,,,,数字电子技术,补充材料待核,校方同名,培养学生分析和解决电路与电子技术的基本能力…6人一组，应用数字电路有关知识，完成一篇论文,旧版 EI205，教学目标、教学内容表首行,https://bjwb.seiee.sjtu.edu.cn/bkjwb/info/13322.htm
+MATH1205,2.A.1.e,待独立标注,进行线性代数计算,,,,线性代数,补充材料待核,校方同名,线性代数的基本概念、基本原理与基本计算方法…运用计算机解决与线性代数相关的实际问题,线性代数 B 类，课程介绍,https://faculty.sjtu.edu.cn/wangzengqi/zh_CN/skxx/170844/content/178909.htm
+MATH1205,2.B.2.i,待独立标注,把实际问题转成可计算模型,,,,线性代数,补充材料待核,校方同名,线性代数的基本概念、基本原理与基本计算方法…运用计算机解决与线性代数相关的实际问题,线性代数 B 类，课程介绍,https://faculty.sjtu.edu.cn/wangzengqi/zh_CN/skxx/170844/content/178909.htm
+MATH1207,2.A.1.e,待独立标注,估计参数,,,,概率统计,课程组材料,课程组,掌握参数估计、假设检验等数理统计的基本方法…从案例与实际问题出发，对随机现象进行建模,培养目标、参数估计,https://ai4edu.sjtu.edu.cn/gltj/syllabus
+MATH1207,2.A.2.a,待独立标注,依据样本检验假设,,,,概率统计,课程组材料,课程组,掌握参数估计、假设检验等数理统计的基本方法…从案例与实际问题出发，对随机现象进行建模,培养目标、参数估计,https://ai4edu.sjtu.edu.cn/gltj/syllabus
+MATH1207,2.B.2.i,待独立标注,将实际问题转为随机模型,,,,概率统计,课程组材料,课程组,掌握参数估计、假设检验等数理统计的基本方法…从案例与实际问题出发，对随机现象进行建模,培养目标、参数估计,https://ai4edu.sjtu.edu.cn/gltj/syllabus
+SE1301,2.B.2.i,待独立标注,整合解释器和界面,,,,软件基础实践,补充材料待核,实践记录,A minimalist QBasic implementation in rust with a Qt UI.,QBasic 期末项目 README,https://githubhelp.com/mdrkrg/qbasic-rs
+SE1301,2.B.3.e,待独立标注,编写语言实现,,,,软件基础实践,补充材料待核,实践记录,A minimalist QBasic implementation in rust with a Qt UI.,QBasic 期末项目 README,https://githubhelp.com/mdrkrg/qbasic-rs
+SE2303,2.A.1.c,待独立标注,记录需求,,,,软件工程原理与实践,课程组材料,课程组,基于Git的协同开发…撰写需求文档…遵循编码规范进行项目的编码…设计项目的软件测试用例,课程大纲，需求工程、引言、编码、测试及实践项目,https://base.sjtu.edu.cn/se/Outline.html
+SE2303,2.B.1.b,待独立标注,协同开发,,,,软件工程原理与实践,课程组材料,课程组,基于Git的协同开发…撰写需求文档…遵循编码规范进行项目的编码…设计项目的软件测试用例,课程大纲，需求工程、引言、编码、测试及实践项目,https://base.sjtu.edu.cn/se/Outline.html
+SE2303,2.B.3.e,待独立标注,按规范实现功能,,,,软件工程原理与实践,课程组材料,课程组,基于Git的协同开发…撰写需求文档…遵循编码规范进行项目的编码…设计项目的软件测试用例,课程大纲，需求工程、引言、编码、测试及实践项目,https://base.sjtu.edu.cn/se/Outline.html
+SE2303,2.B.3.m,待独立标注,设计测试用例,,,,软件工程原理与实践,课程组材料,课程组,基于Git的协同开发…撰写需求文档…遵循编码规范进行项目的编码…设计项目的软件测试用例,课程大纲，需求工程、引言、编码、测试及实践项目,https://base.sjtu.edu.cn/se/Outline.html
+SE2321,2.A.1.d,待独立标注,解释功能实现,,,,互联网应用开发技术,补充材料待核,实践记录,数据库脚本…SQL文件…接口与实现分离的好处…java、JavaScript的差别…抽查一个具体的功能点然后完成解释具体的实现,2022 春书店项目，数据库脚本与答辩,https://githubhelp.com/Musicminion/SJTU-SE2321-Web-Application-Development
+SE2321,2.B.3.e,待独立标注,实现业务功能,,,,互联网应用开发技术,补充材料待核,实践记录,数据库脚本…SQL文件…接口与实现分离的好处…java、JavaScript的差别…抽查一个具体的功能点然后完成解释具体的实现,2022 春书店项目，数据库脚本与答辩,https://githubhelp.com/Musicminion/SJTU-SE2321-Web-Application-Development
+SE2321,2.B.4.g,待独立标注,分析分层接口影响,,,,互联网应用开发技术,补充材料待核,实践记录,数据库脚本…SQL文件…接口与实现分离的好处…java、JavaScript的差别…抽查一个具体的功能点然后完成解释具体的实现,2022 春书店项目，数据库脚本与答辩,https://githubhelp.com/Musicminion/SJTU-SE2321-Web-Application-Development
+SE2322,2.A.1.e,待独立标注,计算图上路径,,,,高级数据结构,补充材料待核,实践记录,Lab2 图的最短路…KMP和并发编程,2022–23 春，作业 11、13,https://githubhelp.com/Musicminion/2022-2023-2-Advanced-Data-Structure
+SE2322,2.B.3.e,待独立标注,编写并发程序,,,,高级数据结构,补充材料待核,实践记录,Lab2 图的最短路…KMP和并发编程,2022–23 春，作业 11、13,https://githubhelp.com/Musicminion/2022-2023-2-Advanced-Data-Structure
+SE2324,2.A.1.e,待独立标注,应用数值计算,,,,计算机科学的数学基础,补充材料待核,课程笔记,概率论+凸优化+数值计算…对几种优化问题的判断以及一些常见的算法原理,修读反馈，课程内容与凸优化,https://sjtu.my/contract/course/SE2324
+SE2324,2.A.2.a,待独立标注,辨别不同优化问题,,,,计算机科学的数学基础,补充材料待核,课程笔记,概率论+凸优化+数值计算…对几种优化问题的判断以及一些常见的算法原理,修读反馈，课程内容与凸优化,https://sjtu.my/contract/course/SE2324
+SE3306,2.B.3.e,待独立标注,编写图形程序,,,,计算机图形学,补充材料待核,校方同名,覆盖三维计算机图形学处理管线的所有重要环节…基于标准图形库OpenGL的编程作业,SE344 课程简介，旧课号,https://xsb.seiee.sjtu.edu.cn/seiee_mobile/info/13992.htm
+SE3306,2.B.4.g,待独立标注,分析渲染各阶段的联系,,,,计算机图形学,补充材料待核,校方同名,覆盖三维计算机图形学处理管线的所有重要环节…基于标准图形库OpenGL的编程作业,SE344 课程简介，旧课号,https://xsb.seiee.sjtu.edu.cn/seiee_mobile/info/13992.htm
+SE3331,2.B.2.i,待独立标注,处理多种故障情形,,,,计算机系统工程,补充材料待核,合作课程,实现一个简单的用户空间文件系统YFS…保证文件系统在高并发情形下的正确性…实现文件系统的容错机制,计算机系统工程，实验及课程目标,https://cloud.tencent.cn/edu/university/course-1006
+SE3331,2.B.3.e,待独立标注,实现文件系统,,,,计算机系统工程,补充材料待核,合作课程,实现一个简单的用户空间文件系统YFS…保证文件系统在高并发情形下的正确性…实现文件系统的容错机制,计算机系统工程，实验及课程目标,https://cloud.tencent.cn/edu/university/course-1006
+SE3331,2.B.4.g,待独立标注,分析并发对正确性的影响,,,,计算机系统工程,补充材料待核,合作课程,实现一个简单的用户空间文件系统YFS…保证文件系统在高并发情形下的正确性…实现文件系统的容错机制,计算机系统工程，实验及课程目标,https://cloud.tencent.cn/edu/university/course-1006
+SE3332,2.A.1.e,待独立标注,计算预测损失,,,,机器学习,补充材料待核,课程笔记,交叉验证…设计好的损失函数评估预测模型在整个数据分布的表现,模型评估、交叉验证与损失函数,https://foxions.com/note/se/se3332-ml/
+SE3332,2.A.2.a,待独立标注,判断泛化依据是否充分,,,,机器学习,补充材料待核,课程笔记,交叉验证…设计好的损失函数评估预测模型在整个数据分布的表现,模型评估、交叉验证与损失函数,https://foxions.com/note/se/se3332-ml/
+SE3332,2.B.4.h,待独立标注,评估模型表现,,,,机器学习,补充材料待核,课程笔记,交叉验证…设计好的损失函数评估预测模型在整个数据分布的表现,模型评估、交叉验证与损失函数,https://foxions.com/note/se/se3332-ml/
+SE3336,2.A.2.a,待独立标注,判断问题严重程度,,,,软件测试,补充材料待核,课程笔记,生成测试用例…判断测试覆盖率…参与者详细阅读代码，按严重性分级列出问题,测试流程、评审准备与跟进,https://foxions.com/note/se/se3336-software_test/
+SE3336,2.B.3.m,待独立标注,验证软件质量,,,,软件测试,补充材料待核,课程笔记,生成测试用例…判断测试覆盖率…参与者详细阅读代码，按严重性分级列出问题,测试流程、评审准备与跟进,https://foxions.com/note/se/se3336-software_test/
+SE3336,2.B.4.h,待独立标注,用覆盖指标评估测试结果,,,,软件测试,补充材料待核,课程笔记,生成测试用例…判断测试覆盖率…参与者详细阅读代码，按严重性分级列出问题,测试流程、评审准备与跟进,https://foxions.com/note/se/se3336-software_test/
+SE3353,2.A.1.c,待独立标注,描述实现方式,,,,应用系统体系架构,补充材料待核,实践记录,构建你的E-BookStore的集群…Redis实例(存储session)…Tomcat后端实例…详细叙述你的实现方式…docker集群中的错误定位…docker-compose的MySQL,2021 年作业 10，集群要求及部署记录,https://www.chenbao.tech/blog/2021/12/18/SE3353-assignment10/
+SE3353,2.B.2.i,待独立标注,组织多组件部署,,,,应用系统体系架构,补充材料待核,实践记录,构建你的E-BookStore的集群…Redis实例(存储session)…Tomcat后端实例…详细叙述你的实现方式…docker集群中的错误定位…docker-compose的MySQL,2021 年作业 10，集群要求及部署记录,https://www.chenbao.tech/blog/2021/12/18/SE3353-assignment10/
+SE3353,2.B.3.k,待独立标注,定位集群错误,,,,应用系统体系架构,补充材料待核,实践记录,构建你的E-BookStore的集群…Redis实例(存储session)…Tomcat后端实例…详细叙述你的实现方式…docker集群中的错误定位…docker-compose的MySQL,2021 年作业 10，集群要求及部署记录,https://www.chenbao.tech/blog/2021/12/18/SE3353-assignment10/
+SE3353,2.B.4.g,待独立标注,分析多实例间状态共享,,,,应用系统体系架构,补充材料待核,实践记录,构建你的E-BookStore的集群…Redis实例(存储session)…Tomcat后端实例…详细叙述你的实现方式…docker集群中的错误定位…docker-compose的MySQL,2021 年作业 10，集群要求及部署记录,https://www.chenbao.tech/blog/2021/12/18/SE3353-assignment10/
+SE3355,2.B.3.a,待独立标注,把设计要求拆成可测功能,,,,编译原理与技术,课程组材料,课程组,新建一个项目…GNU/Linux 平台上进行测试…基础 Docker 环境…为设计需求中的每个具体功能点自行设计测试用例…使用 Git 版本控制系统管理你的项目源码,2026 实验开发指南，测试环境及符合性清单,https://ipads.sjtu.edu.cn/courses/compilers/labs/tutorial.html
+SE3355,2.B.3.e,待独立标注,维护实验源码,,,,编译原理与技术,课程组材料,课程组,新建一个项目…GNU/Linux 平台上进行测试…基础 Docker 环境…为设计需求中的每个具体功能点自行设计测试用例…使用 Git 版本控制系统管理你的项目源码,2026 实验开发指南，测试环境及符合性清单,https://ipads.sjtu.edu.cn/courses/compilers/labs/tutorial.html
+SE3355,2.B.3.m,待独立标注,逐项检查语言功能,,,,编译原理与技术,课程组材料,课程组,新建一个项目…GNU/Linux 平台上进行测试…基础 Docker 环境…为设计需求中的每个具体功能点自行设计测试用例…使用 Git 版本控制系统管理你的项目源码,2026 实验开发指南，测试环境及符合性清单,https://ipads.sjtu.edu.cn/courses/compilers/labs/tutorial.html
+SE3356,2.B.1.b,待独立标注,组队交付项目,,,,云操作系统设计与实践,待核实,课号冲突,k8s的小作业认真写…配置环境…这个大作业最终能不能做出来和组队强相关,云操作系统 README，标题与正文课号不一致，按题名暂配,https://githubhelp.com/Musicminion/2022-2023-1-Cloud-OS
+SE3356,2.B.3.d,待独立标注,配置练习环境,,,,云操作系统设计与实践,待核实,课号冲突,k8s的小作业认真写…配置环境…这个大作业最终能不能做出来和组队强相关,云操作系统 README，标题与正文课号不一致，按题名暂配,https://githubhelp.com/Musicminion/2022-2023-1-Cloud-OS
+SE3357,2.B.2.i,待独立标注,协调多模块实现,,,,操作系统,补充材料待核,实践记录,编写采用微内核架构的Chcore OS相关代码…虚拟/物理地址管理、进程线程创建、异常处理、多核多进程调度、IPC机制,ChCore Lab 项目说明,https://github.com/Electronic-Waste/Chcore
+SE3357,2.B.3.e,待独立标注,编写内核代码,,,,操作系统,补充材料待核,实践记录,编写采用微内核架构的Chcore OS相关代码…虚拟/物理地址管理、进程线程创建、异常处理、多核多进程调度、IPC机制,ChCore Lab 项目说明,https://github.com/Electronic-Waste/Chcore
+SE3357,2.B.4.g,待独立标注,分析进程与资源管理的联系,,,,操作系统,补充材料待核,实践记录,编写采用微内核架构的Chcore OS相关代码…虚拟/物理地址管理、进程线程创建、异常处理、多核多进程调度、IPC机制,ChCore Lab 项目说明,https://github.com/Electronic-Waste/Chcore

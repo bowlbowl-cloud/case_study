@@ -1,0 +1,33 @@
+﻿Tool Key,高需求,列出但未标高需求,该职业未列出,词表外,JD Count,Course Count,Primary Count
+python,6,0,0,0,6,1,1
+oracle java,4,0,0,0,4,1,0
+apache spark,0,3,0,0,3,0,0
+mysql,2,1,0,0,3,1,0
+pytorch,3,0,0,0,3,0,0
+LOCAL-07,0,0,0,2,2,0,0
+apache hadoop,1,1,0,0,2,1,1
+apache hive,0,2,0,0,2,0,0
+firewall software,2,0,0,0,2,0,0
+linux,2,0,0,0,2,1,1
+oracle database,2,0,0,0,2,0,0
+postgresql,2,0,0,0,2,0,0
+structured query language sql,2,0,0,0,2,3,2
+vue.js,2,0,0,0,2,0,0
+LOCAL-08,0,0,0,1,1,0,0
+LOCAL-09,0,0,0,1,1,0,0
+LOCAL-10,0,0,0,1,1,0,0
+c++,1,0,0,0,1,1,1
+cascading style sheets css,1,0,0,0,1,0,0
+hypertext markup language html,1,0,0,0,1,0,0
+intrusion detection system ids,0,1,0,0,1,0,0
+intrusion prevention system ips,0,0,1,0,1,0,0
+javascript,1,0,0,0,1,1,0
+microsoft excel,1,0,0,0,1,0,0
+microsoft sql server,1,0,0,0,1,0,0
+oracle java 2 platform enterprise edition j2ee,0,1,0,0,1,0,0
+secure shell ssh software,0,1,0,0,1,0,0
+shell script,0,1,0,0,1,0,0
+spring boot,1,0,0,0,1,0,0
+spring framework,1,0,0,0,1,0,0
+tensorflow,1,0,0,0,1,0,0
+typescript,1,0,0,0,1,0,0
