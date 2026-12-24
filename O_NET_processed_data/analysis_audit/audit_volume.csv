@@ -1,0 +1,14 @@
+﻿表名,原始行数,提取行数,类型,保留比例
+occupation_data,1016,20,核心表,0.0197
+essential_skills,18200,400,核心表,0.022
+transferable_skills,45500,1000,核心表,0.022
+software_skills,31821,4448,核心表,0.1398
+task_statements,18838,445,核心表,0.0236
+task_ratings,165780,3960,核心表,0.0239
+knowledge,60060,1320,核心表,0.022
+education,11495,258,核心表,0.0224
+education_categories,24,24,核心表,1.0
+scales_reference,33,33,参考表,1.0
+content_model_reference,3006,3006,参考表,1.0
+task_categories,7,7,参考表,1.0
+level_scale_anchors,483,483,参考表,1.0

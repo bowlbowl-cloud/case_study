@@ -1,0 +1,9 @@
+﻿表名,记录数,覆盖职业数,列数,类型
+occupations,20,20,6,核心
+skills,700,20,28,核心
+software_tools,4448,20,9,核心
+tasks,445,20,28,核心
+knowledge,660,20,27,核心
+education,240,20,21,核心
+task_frequency,3080,20,21,补充
+education_certifications,18,18,20,补充

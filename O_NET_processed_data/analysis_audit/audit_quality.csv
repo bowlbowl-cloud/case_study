@@ -1,0 +1,14 @@
+﻿表名,记录数,完全重复行,重复记录标识,必需标识缺失,官方抑制标记_Y,不相关标记_Y
+occupation_data,20,0,0,0,0,0
+essential_skills,400,0,0,0,8,0
+transferable_skills,1000,0,0,0,33,50
+software_skills,4448,0,0,0,0,0
+task_statements,445,0,0,0,0,0
+task_ratings,3960,0,0,0,6,0
+knowledge,1320,0,0,0,69,203
+education,258,0,0,0,2,0
+education_categories,24,0,0,0,0,0
+scales_reference,33,0,0,0,0,0
+content_model_reference,3006,0,0,0,0,0
+task_categories,7,0,0,0,0,0
+level_scale_anchors,483,0,0,0,0,0

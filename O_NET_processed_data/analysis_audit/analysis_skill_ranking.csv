@@ -1,0 +1,36 @@
+﻿Element ID,Element Name,Skill_Type,mean_importance,valid_occupations
+2.A.2.a,Critical Thinking,Essential,3.877,20
+2.A.1.a,Reading Comprehension,Essential,3.8575000000000004,20
+2.A.1.b,Active Listening,Essential,3.7015000000000002,20
+2.B.2.i,Complex Problem Solving,Transferable,3.627,20
+2.B.4.e,Judgment and Decision Making,Transferable,3.507,20
+2.A.1.d,Speaking,Essential,3.469,20
+2.B.3.e,Programming,Transferable,3.4435000000000002,20
+2.A.1.c,Writing,Essential,3.418,20
+2.A.2.b,Active Learning,Essential,3.38,20
+2.B.4.g,Systems Analysis,Transferable,3.375,20
+2.B.4.h,Systems Evaluation,Transferable,3.313,20
+2.A.2.d,Monitoring,Essential,3.2744999999999997,20
+2.B.5.a,Time Management,Transferable,3.0495,20
+2.B.1.b,Coordination,Transferable,3.013,20
+2.B.1.a,Social Perceptiveness,Transferable,2.9204999999999997,20
+2.A.1.e,Mathematics,Essential,2.8625,20
+2.A.2.c,Learning Strategies,Essential,2.8445,20
+2.B.3.m,Quality Control Analysis,Transferable,2.8125,20
+2.B.1.e,Instructing,Transferable,2.8120000000000003,20
+2.B.1.f,Service Orientation,Transferable,2.776,20
+2.B.3.a,Operations Analysis,Transferable,2.749,20
+2.B.1.c,Persuasion,Transferable,2.7445,20
+2.B.3.g,Operations Monitoring,Transferable,2.6065,20
+2.B.5.d,Management of Personnel Resources,Transferable,2.506,20
+2.B.3.b,Technology Design,Transferable,2.506,20
+2.B.1.d,Negotiation,Transferable,2.5045,20
+2.B.3.k,Troubleshooting,Transferable,2.3434999999999997,20
+2.A.1.f,Science,Essential,2.106,20
+2.B.5.b,Management of Financial Resources,Transferable,1.887,20
+2.B.5.c,Management of Material Resources,Transferable,1.8755,20
+2.B.3.h,Operation and Control,Transferable,1.762,20
+2.B.3.c,Equipment Selection,Transferable,1.736,20
+2.B.3.d,Installation,Transferable,1.4745000000000001,20
+2.B.3.l,Repairing,Transferable,1.4545,20
+2.B.3.j,Equipment Maintenance,Transferable,1.4300000000000002,20

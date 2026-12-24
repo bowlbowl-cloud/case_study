@@ -1,0 +1,23 @@
+﻿表名,Scale ID,Rating status,记录数
+essential_skills,IM,usable,200
+essential_skills,LV,suppressed,8
+essential_skills,LV,usable,192
+transferable_skills,IM,usable,500
+transferable_skills,LV,not relevant,46
+transferable_skills,LV,suppressed,29
+transferable_skills,LV,suppressed; not relevant,4
+transferable_skills,LV,usable,421
+knowledge,IM,usable,660
+knowledge,LV,not relevant,151
+knowledge,LV,suppressed,17
+knowledge,LV,suppressed; not relevant,52
+knowledge,LV,usable,440
+task_ratings,FT,suppressed,5
+task_ratings,FT,usable,3075
+task_ratings,IM,usable,440
+task_ratings,RT,suppressed,1
+task_ratings,RT,usable,439
+education,IM,usable,18
+education,RL,suppressed,2
+education,RL,usable,178
+education,RQ,usable,60

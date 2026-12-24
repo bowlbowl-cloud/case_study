@@ -1,0 +1,19 @@
+﻿O*NET-SOC Code,Title,Element ID,Element Name,Scale ID,Scale Name,Category,Data Value,N,Standard Error,Lower CI Bound,Upper CI Bound,Recommend Suppress,Date,Domain Source,Data Value Raw,Date ISO,Invalid scale or value,Rating status,Usable Value
+15-1211.00,Computer Systems Analysts,2.D.4.a,Job-Related Professional Certification,IM,Importance,,2.22,20,0.3873,1.4095,3.0307,N,08/2023,Incumbent,2.22,2023-08,False,usable,2.22
+15-1241.00,Computer Network Architects,2.D.4.a,Job-Related Professional Certification,IM,Importance,,3.55,20,,,,,08/2024,Occupational Expert,3.55,2024-08,False,usable,3.55
+15-1242.00,Database Administrators,2.D.4.a,Job-Related Professional Certification,IM,Importance,,2.28,26,0.1247,2.0203,2.5341,N,08/2023,Incumbent,2.28,2023-08,False,usable,2.28
+15-1243.00,Database Architects,2.D.4.a,Job-Related Professional Certification,IM,Importance,,2.52,21,,,,,08/2023,Occupational Expert,2.52,2023-08,False,usable,2.52
+15-1243.01,Data Warehousing Specialists,2.D.4.a,Job-Related Professional Certification,IM,Importance,,1.74,19,,,,,08/2018,Occupational Expert,1.74,2018-08,False,usable,1.74
+15-1244.00,Network and Computer Systems Administrators,2.D.4.a,Job-Related Professional Certification,IM,Importance,,3.77,30,,,,,08/2026,Occupational Expert,3.77,2026-08,False,usable,3.77
+15-1252.00,Software Developers,2.D.4.a,Job-Related Professional Certification,IM,Importance,,2.55,22,0.2259,2.0757,3.0152,N,08/2025,Incumbent,2.55,2025-08,False,usable,2.55
+15-1253.00,Software Quality Assurance Analysts and Testers,2.D.4.a,Job-Related Professional Certification,IM,Importance,,2.85,34,,,,,08/2022,Occupational Expert,2.85,2022-08,False,usable,2.85
+15-1254.00,Web Developers,2.D.4.a,Job-Related Professional Certification,IM,Importance,,2.38,21,,,,,07/2017,Occupational Expert,2.38,2017-07,False,usable,2.38
+15-1255.00,Web and Digital Interface Designers,2.D.4.a,Job-Related Professional Certification,IM,Importance,,1.93,17,0.3524,1.1857,2.6798,N,08/2026,Incumbent,1.93,2026-08,False,usable,1.93
+15-1299.01,Web Administrators,2.D.4.a,Job-Related Professional Certification,IM,Importance,,2.4,20,,,,,08/2018,Occupational Expert,2.40,2018-08,False,usable,2.4
+15-1299.04,Penetration Testers,2.D.4.a,Job-Related Professional Certification,IM,Importance,,4.35,20,,,,,08/2026,Occupational Expert,4.35,2026-08,False,usable,4.35
+15-1299.05,Information Security Engineers,2.D.4.a,Job-Related Professional Certification,IM,Importance,,3.79,19,,,,,08/2025,Occupational Expert,3.79,2025-08,False,usable,3.79
+15-1299.06,Digital Forensics Analysts,2.D.4.a,Job-Related Professional Certification,IM,Importance,,3.59,27,,,,,08/2026,Occupational Expert,3.59,2026-08,False,usable,3.59
+15-1299.07,Blockchain Engineers,2.D.4.a,Job-Related Professional Certification,IM,Importance,,3.31,16,,,,,08/2026,Occupational Expert,3.31,2026-08,False,usable,3.31
+15-1299.08,Computer Systems Engineers/Architects,2.D.4.a,Job-Related Professional Certification,IM,Importance,,3.55,22,,,,,08/2024,Occupational Expert,3.55,2024-08,False,usable,3.55
+15-2051.00,Data Scientists,2.D.4.a,Job-Related Professional Certification,IM,Importance,,1.88,25,,,,,08/2026,Occupational Expert,1.88,2026-08,False,usable,1.88
+15-2051.01,Business Intelligence Analysts,2.D.4.a,Job-Related Professional Certification,IM,Importance,,1.82,22,,,,,08/2024,Occupational Expert,1.82,2024-08,False,usable,1.82

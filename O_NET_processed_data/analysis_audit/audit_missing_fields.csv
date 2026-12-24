@@ -1,0 +1,117 @@
+﻿表名,字段,空值数
+occupation_data,O*NET-SOC Code,0
+occupation_data,Title,0
+occupation_data,Description,0
+essential_skills,O*NET-SOC Code,0
+essential_skills,Title,0
+essential_skills,Element ID,0
+essential_skills,Element Name,0
+essential_skills,Scale ID,0
+essential_skills,Scale Name,0
+essential_skills,Data Value,0
+essential_skills,N,0
+essential_skills,Standard Error,0
+essential_skills,Lower CI Bound,0
+essential_skills,Upper CI Bound,0
+essential_skills,Recommend Suppress,0
+essential_skills,Not Relevant,200
+essential_skills,Date,0
+essential_skills,Domain Source,0
+transferable_skills,O*NET-SOC Code,0
+transferable_skills,Title,0
+transferable_skills,Element ID,0
+transferable_skills,Element Name,0
+transferable_skills,Scale ID,0
+transferable_skills,Scale Name,0
+transferable_skills,Data Value,0
+transferable_skills,N,0
+transferable_skills,Standard Error,0
+transferable_skills,Lower CI Bound,0
+transferable_skills,Upper CI Bound,0
+transferable_skills,Recommend Suppress,0
+transferable_skills,Not Relevant,500
+transferable_skills,Date,0
+transferable_skills,Domain Source,0
+software_skills,O*NET-SOC Code,0
+software_skills,Title,0
+software_skills,Workplace Example,0
+software_skills,Element ID,0
+software_skills,Element Name,0
+software_skills,Hot Technology,0
+software_skills,In Demand,0
+task_statements,O*NET-SOC Code,0
+task_statements,Title,0
+task_statements,Task ID,0
+task_statements,Task,0
+task_statements,Task Type,5
+task_statements,Incumbents Responding,5
+task_statements,Date,0
+task_statements,Domain Source,0
+task_ratings,O*NET-SOC Code,0
+task_ratings,Title,0
+task_ratings,Task ID,0
+task_ratings,Task,0
+task_ratings,Scale ID,0
+task_ratings,Scale Name,0
+task_ratings,Category,880
+task_ratings,Data Value,0
+task_ratings,N,0
+task_ratings,Standard Error,2925
+task_ratings,Lower CI Bound,2978
+task_ratings,Upper CI Bound,2978
+task_ratings,Recommend Suppress,2925
+task_ratings,Date,0
+task_ratings,Domain Source,0
+knowledge,O*NET-SOC Code,0
+knowledge,Title,0
+knowledge,Element ID,0
+knowledge,Element Name,0
+knowledge,Scale ID,0
+knowledge,Scale Name,0
+knowledge,Data Value,0
+knowledge,N,0
+knowledge,Standard Error,924
+knowledge,Lower CI Bound,942
+knowledge,Upper CI Bound,942
+knowledge,Recommend Suppress,924
+knowledge,Not Relevant,660
+knowledge,Date,0
+knowledge,Domain Source,0
+education,O*NET-SOC Code,0
+education,Title,0
+education,Element ID,0
+education,Element Name,0
+education,Scale ID,0
+education,Scale Name,0
+education,Category,18
+education,Data Value,0
+education,N,0
+education,Standard Error,182
+education,Lower CI Bound,222
+education,Upper CI Bound,222
+education,Recommend Suppress,182
+education,Date,0
+education,Domain Source,0
+education_categories,Element ID,0
+education_categories,Element Name,0
+education_categories,Scale ID,0
+education_categories,Scale Name,0
+education_categories,Category,0
+education_categories,Category Description,0
+scales_reference,Scale ID,0
+scales_reference,Scale Name,0
+scales_reference,Minimum,0
+scales_reference,Maximum,0
+content_model_reference,Element ID,0
+content_model_reference,Element Name,0
+content_model_reference,Description,2419
+task_categories,Scale ID,0
+task_categories,Scale Name,0
+task_categories,Category,0
+task_categories,Category Description,0
+level_scale_anchors,Element ID,0
+level_scale_anchors,Element Name,0
+level_scale_anchors,Scale ID,0
+level_scale_anchors,Scale Name,0
+level_scale_anchors,Anchor Value,0
+level_scale_anchors,Anchor Description,0

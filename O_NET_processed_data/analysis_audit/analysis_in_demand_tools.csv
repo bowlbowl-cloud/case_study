@@ -1,0 +1,123 @@
+﻿Tool Key,tool,occupations
+python,Python,18
+microsoft azure software,Microsoft Azure software,17
+structured query language sql,Structured query language SQL,17
+amazon web services aws software,Amazon Web Services AWS software,16
+linux,Linux,12
+microsoft office software,Microsoft Office software,11
+microsoft excel,Microsoft Excel,10
+oracle java,Oracle Java,10
+firewall software,Firewall software,8
+git,Git,8
+javascript,JavaScript,8
+microsoft powershell,Microsoft PowerShell,8
+atlassian jira,Atlassian JIRA,6
+c++,C++,6
+kubernetes,Kubernetes,6
+microsoft power bi,Microsoft Power BI,6
+bash,Bash,5
+c#,C#,5
+cascading style sheets css,Cascading style sheets CSS,5
+github,GitHub,5
+hypertext markup language html,Hypertext markup language HTML,5
+ibm terraform,IBM Terraform,5
+microsoft powerpoint,Microsoft PowerPoint,5
+tableau,Tableau,5
+docker,Docker,4
+go,Go,4
+jenkins ci,Jenkins CI,4
+microsoft active directory,Microsoft Active Directory,4
+postgresql,PostgreSQL,4
+restful api,RESTful API,4
+react,React,4
+snowflake,Snowflake,4
+splunk enterprise,Splunk Enterprise,4
+typescript,TypeScript,4
+unix,UNIX,4
+ansible software,Ansible software,3
+apache kafka,Apache Kafka,3
+c,C,3
+google angular,Google Angular,3
+mitre att&ck software,MITRE ATT&CK software,3
+microsoft sharepoint,Microsoft SharePoint,3
+nosql,NoSQL,3
+node.js,Node.js,3
+r,R,3
+sap software,SAP software,3
+web application software,Web application software,3
+adobe creative cloud software,Adobe Creative Cloud software,2
+adobe photoshop,Adobe Photoshop,2
+microsoft sql server,Microsoft SQL Server,2
+microsoft windows server,Microsoft Windows Server,2
+mysql,MySQL,2
+php,PHP,2
+sas,SAS,2
+servicenow,ServiceNow,2
+spring boot,Spring Boot,2
+spring framework,Spring Framework,2
+wordpress,WordPress,2
+adobe illustrator,Adobe Illustrator,1
+adobe xd,Adobe XD,1
+amazon redshift,Amazon Redshift,1
+amazon web services aws cloudformation,Amazon Web Services AWS CloudFormation,1
+apache airflow,Apache Airflow,1
+apache hadoop,Apache Hadoop,1
+apache jmeter,Apache JMeter,1
+apache tomcat,Apache Tomcat,1
+atlassian confluence,Atlassian Confluence,1
+border gateway protocol bgp,Border Gateway Protocol BGP,1
+content management systems cms,Content management systems CMS,1
+drupal,Drupal,1
+extensible markup language xml,Extensible markup language XML,1
+figma,Figma,1
+gitlab,GitLab,1
+google analytics,Google Analytics,1
+graphql,GraphQL,1
+informatica software,Informatica software,1
+javascript object notation json,JavaScript Object Notation JSON,1
+javascript framework software,JavaScript framework software,1
+kali linux,Kali Linux,1
+magellan firmware,Magellan Firmware,1
+metasploit,Metasploit,1
+microsoft access,Microsoft Access,1
+microsoft azure data factory,Microsoft Azure Data Factory,1
+microsoft azure devops services,Microsoft Azure DevOps Services,1
+microsoft internet information services (iis),Microsoft Internet Information Services (IIS),1
+microsoft outlook,Microsoft Outlook,1
+microsoft playwright,Microsoft Playwright,1
+microsoft sql server integration services ssis,Microsoft SQL Server Integration Services SSIS,1
+mongodb,MongoDB,1
+nmap,Nmap,1
+numpy,NumPy,1
+operational data store ods software,Operational Data Store ODS software,1
+oracle cloud software,Oracle Cloud software,1
+oracle database,Oracle Database,1
+oracle pl/sql,Oracle PL/SQL,1
+portswigger burp suite,Portswigger BurP Suite,1
+postman,Postman,1
+pyspark,PySpark,1
+pytorch,PyTorch,1
+qualys cloud platform,Qualys Cloud Platform,1
+rest assured,REST Assured,1
+react redux,React Redux,1
+red hat enterprise linux,Red Hat Enterprise Linux,1
+redis,Redis,1
+reporting software,Reporting software,1
+rust programming language,Rust programming language,1
+salesforce software,Salesforce software,1
+scala,Scala,1
+scikit-learn,Scikit-learn,1
+selenium,Selenium,1
+shell script,Shell script,1
+single sign-on sso,Single sign-on SSO,1
+solarwinds,SolarWinds,1
+solidity,Solidity,1
+tenable nessus,Tenable Nessus,1
+tensorflow,TensorFlow,1
+testng,TestNG,1
+transact-sql,Transact-SQL,1
+vue.js,Vue.js,1
+web server software,Web server software,1
+emass,eMASS,1
+jquery,jQuery,1
+pandas,pandas,1
