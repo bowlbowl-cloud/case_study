@@ -133,29 +133,57 @@ python -m unittest knowledge_graph.test_queries
 python -m knowledge_graph.figure
 ```
 
-## 四、任务 D：差距分析与决策支持技术演示
+## 四、任务 D：差距分析与决策支持技术演示（已完成）
 
-基于知识图谱设计并实现可交互的查询与分析页面，重点考虑以下功能：
+基于任务 C 的知识图谱（不重新构图，直接调用 `knowledge_graph` 的查询接口），设计并实现单页交互原型 [app.py](app.py)，完成「职业需求查询 → 已修课程 → 能力覆盖率 → 缺口识别 → 选课推荐 → 选课前后的覆盖率对比」的完整流程。指标计算与推荐规则独立放在 [gap_analysis/](gap_analysis/) 中，说明与手算核对见 [gap_analysis/README.md](gap_analysis/README.md)。
 
-- **职业需求查询**：选择目标职业，展示其所需的技能、软件工具、知识领域及相关要求。
-- **课程培养查询**：选择课程，展示其培养的能力及关联职业。
-- **能力差距分析**：输入目标职业及已修课程，计算课程能力覆盖率，识别尚未覆盖的职业能力需求。
-- **个性化选课推荐**：根据能力缺口推荐相关课程或建议自学，并展示选课前后的能力覆盖率变化及推荐理由。
+### 页面能做什么
 
-最终的技术演示至少应该体现以下过程：
+| 页面功能 | 内容 | 数据来源 |
+|---|---|---|
+| 职业需求查询 | 选目标职业，展示其要求的通用技能（IM/LV）、软件工具（是否高需求）、知识领域，以及任务和教育要求 | C 的 `requirements` |
+| 课程培养查询 | 已选课程覆盖了哪些岗位要求、依据是哪条课程大纲原文与定位；证据不足的课程会列出排除原因 | C 的 `gaps` + `explain_coverage` |
+| 能力差距分析 | 当前选课下的缺口清单（按重要度 / 高需求标注），区分未覆盖与待核实 | `gap_analysis.coverage` |
+| 个性化选课推荐 | 从缺口反查可选的方向限选 / 交叉选修，带大纲原文、定位和链接；勾选后并排显示选课前后的覆盖率变化 | `gap_analysis.recommend_courses` + `compare` |
 
-```text
-选择目标职业
-      ↓
-输入已修课程
-      ↓
-获取职业能力需求与课程培养内容
-      ↓
-计算能力覆盖率
-      ↓
-识别尚未覆盖的能力
-      ↓
-推荐相关课程
-      ↓
-展示推荐前后的覆盖率变化
+### 覆盖率怎么算
+
+沿用分工表的两条规则，两层口径不同、不简单相加：
+
+| 层级 | 算法 | 说明 |
+|---|---|---|
+| 软件工具 | 已覆盖工具数 / 岗位要求的工具总数 | 按数量算；同一工具被多门课提到**只计一次** |
+| 通用技能 | Σ 已覆盖技能的 IM / Σ 全部所需技能的 IM | 按 O*NET 重要度加权；只计 IM 可用的记录 |
+| 知识领域 | 同通用技能，按 IM 加权 | 单列展示 |
+| 待核实 | IM 不可用的记录不参与统计，界面标「待核实」 | 证据不足的课程被排除并显示原因 |
+
+工具范围默认只取高需求（`In Demand = Y`），页面可切换“全部工具”；可勾选“允许用补充材料”对比证据口径。
+
+### 运行与验收
+
+```bash
+python -m pip install streamlit "networkx>=3,<4"
+python -m streamlit run app.py                      # 浏览器打开单页原型
+python -m unittest gap_analysis.test_coverage -v    # 8 条数据层测试
+python -m gap_analysis.architecture                 # 重新生成架构图
 ```
+
+架构图：[processed_data/architecture/architecture.png](processed_data/architecture/architecture.png)，标出资料 → 清洗 → 建图 → 查询 → 指标/推荐 → 展示每一层的输入输出。
+
+| 交付物 | 存储路径 |
+|---|---|
+| 指标计算代码 | [`gap_analysis/__init__.py`](gap_analysis/__init__.py)（`coverage` / `compare` / `recommend_courses` / `explain_coverage`） |
+| 演示原型 | [`app.py`](app.py)（Streamlit 单页，三标签页） |
+| 测试 | [`gap_analysis/test_coverage.py`](gap_analysis/test_coverage.py)（8 条，全部通过） |
+| 架构图 | [`processed_data/architecture/architecture.png`](processed_data/architecture/architecture.png) |
+| 手算核对与说明 | [`gap_analysis/README.md`](gap_analysis/README.md) |
+
+### 演示结果（商业智能分析师 `15-2051.01`，仅高需求工具）
+
+| 场景 | 软件工具 | 通用技能（IM 加权） | 知识领域 |
+|---|---|---|---|
+| 默认必修课 | 0 / 14 = **0.0%** | 22.01 / 89.89 = **24.5%** | 3 / 33 = 15.5% |
+| 加选 AI3613《数据库原理》 | 1 / 14 = **7.1%**（补上 SQL） | 24.5% | 15.5% |
+| 再加 CS3319《数据科学基础》 | 2 / 14 = **14.3%**（补上 Python；SQL 只计一次） | 25.13 / 89.89 = **28.0%** | 15.5% |
+
+两点需要说明：21 门必修课中只有 4 门有可回查的课程材料，其余 17 门被标为待核实/补充材料待核而不计入——所以工具覆盖 0% 是证据口径的结果，不是计算错误；界面里“允许用补充材料”的开关能把它变成有记录覆盖（例如 SE2321 的说明提到 SQL）。
