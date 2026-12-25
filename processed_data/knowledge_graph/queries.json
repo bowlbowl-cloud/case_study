@@ -1,0 +1,1686 @@
+{
+  "occupation": "15-2051.01",
+  "in_demand_only": true,
+  "Q1": {
+    "Skill": [
+      {
+        "id": "Skill:2.A.1.a",
+        "key": "2.A.1.a",
+        "label": "Reading Comprehension",
+        "relation": "requires",
+        "ref": "skills:192",
+        "im": 4.0,
+        "lv": 4.25,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.A.1.b",
+        "key": "2.A.1.b",
+        "label": "Active Listening",
+        "relation": "requires",
+        "ref": "skills:193",
+        "im": 3.88,
+        "lv": 4.0,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.A.1.d",
+        "key": "2.A.1.d",
+        "label": "Speaking",
+        "relation": "requires",
+        "ref": "skills:195",
+        "im": 3.88,
+        "lv": 4.0,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.A.2.a",
+        "key": "2.A.2.a",
+        "label": "Critical Thinking",
+        "relation": "requires",
+        "ref": "skills:198",
+        "im": 3.88,
+        "lv": 4.25,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.A.2.b",
+        "key": "2.A.2.b",
+        "label": "Active Learning",
+        "relation": "requires",
+        "ref": "skills:199",
+        "im": 3.88,
+        "lv": 4.12,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.A.1.c",
+        "key": "2.A.1.c",
+        "label": "Writing",
+        "relation": "requires",
+        "ref": "skills:194",
+        "im": 3.75,
+        "lv": 4.0,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.4.e",
+        "key": "2.B.4.e",
+        "label": "Judgment and Decision Making",
+        "relation": "requires",
+        "ref": "skills:695",
+        "im": 3.62,
+        "lv": 4.0,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.A.1.e",
+        "key": "2.A.1.e",
+        "label": "Mathematics",
+        "relation": "requires",
+        "ref": "skills:196",
+        "im": 3.5,
+        "lv": 3.88,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.2.i",
+        "key": "2.B.2.i",
+        "label": "Complex Problem Solving",
+        "relation": "requires",
+        "ref": "skills:683",
+        "im": 3.38,
+        "lv": 3.75,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.A.2.d",
+        "key": "2.A.2.d",
+        "label": "Monitoring",
+        "relation": "requires",
+        "ref": "skills:201",
+        "im": 3.12,
+        "lv": 3.25,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.4.g",
+        "key": "2.B.4.g",
+        "label": "Systems Analysis",
+        "relation": "requires",
+        "ref": "skills:696",
+        "im": 3.12,
+        "lv": 3.75,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.4.h",
+        "key": "2.B.4.h",
+        "label": "Systems Evaluation",
+        "relation": "requires",
+        "ref": "skills:697",
+        "im": 3.12,
+        "lv": 3.75,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.5.a",
+        "key": "2.B.5.a",
+        "label": "Time Management",
+        "relation": "requires",
+        "ref": "skills:698",
+        "im": 3.12,
+        "lv": 3.0,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.A.2.c",
+        "key": "2.A.2.c",
+        "label": "Learning Strategies",
+        "relation": "requires",
+        "ref": "skills:200",
+        "im": 3.0,
+        "lv": 3.0,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.1.b",
+        "key": "2.B.1.b",
+        "label": "Coordination",
+        "relation": "requires",
+        "ref": "skills:678",
+        "im": 3.0,
+        "lv": 3.0,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.1.e",
+        "key": "2.B.1.e",
+        "label": "Instructing",
+        "relation": "requires",
+        "ref": "skills:681",
+        "im": 3.0,
+        "lv": 3.0,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.1.a",
+        "key": "2.B.1.a",
+        "label": "Social Perceptiveness",
+        "relation": "requires",
+        "ref": "skills:677",
+        "im": 2.88,
+        "lv": 2.88,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.1.c",
+        "key": "2.B.1.c",
+        "label": "Persuasion",
+        "relation": "requires",
+        "ref": "skills:679",
+        "im": 2.88,
+        "lv": 3.0,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.1.f",
+        "key": "2.B.1.f",
+        "label": "Service Orientation",
+        "relation": "requires",
+        "ref": "skills:682",
+        "im": 2.88,
+        "lv": 2.88,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.1.d",
+        "key": "2.B.1.d",
+        "label": "Negotiation",
+        "relation": "requires",
+        "ref": "skills:680",
+        "im": 2.5,
+        "lv": 2.88,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.3.e",
+        "key": "2.B.3.e",
+        "label": "Programming",
+        "relation": "requires",
+        "ref": "skills:688",
+        "im": 2.5,
+        "lv": 2.5,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.5.d",
+        "key": "2.B.5.d",
+        "label": "Management of Personnel Resources",
+        "relation": "requires",
+        "ref": "skills:701",
+        "im": 2.12,
+        "lv": 2.0,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.3.m",
+        "key": "2.B.3.m",
+        "label": "Quality Control Analysis",
+        "relation": "requires",
+        "ref": "skills:694",
+        "im": 2.0,
+        "lv": 1.5,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.3.a",
+        "key": "2.B.3.a",
+        "label": "Operations Analysis",
+        "relation": "requires",
+        "ref": "skills:684",
+        "im": 1.88,
+        "lv": 1.62,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.5.b",
+        "key": "2.B.5.b",
+        "label": "Management of Financial Resources",
+        "relation": "requires",
+        "ref": "skills:699",
+        "im": 1.88,
+        "lv": 1.75,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.3.g",
+        "key": "2.B.3.g",
+        "label": "Operations Monitoring",
+        "relation": "requires",
+        "ref": "skills:689",
+        "im": 1.75,
+        "lv": 1.12,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.5.c",
+        "key": "2.B.5.c",
+        "label": "Management of Material Resources",
+        "relation": "requires",
+        "ref": "skills:700",
+        "im": 1.75,
+        "lv": 1.25,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.A.1.f",
+        "key": "2.A.1.f",
+        "label": "Science",
+        "relation": "requires",
+        "ref": "skills:197",
+        "im": 1.62,
+        "lv": 0.75,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.3.b",
+        "key": "2.B.3.b",
+        "label": "Technology Design",
+        "relation": "requires",
+        "ref": "skills:685",
+        "im": 1.62,
+        "lv": 0.88,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.3.h",
+        "key": "2.B.3.h",
+        "label": "Operation and Control",
+        "relation": "requires",
+        "ref": "skills:690",
+        "im": 1.38,
+        "lv": 0.38,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Skill:2.B.3.c",
+        "key": "2.B.3.c",
+        "label": "Equipment Selection",
+        "relation": "requires",
+        "ref": "skills:686",
+        "im": 1.0,
+        "lv": null,
+        "im_status": "usable",
+        "lv_status": "not relevant"
+      },
+      {
+        "id": "Skill:2.B.3.d",
+        "key": "2.B.3.d",
+        "label": "Installation",
+        "relation": "requires",
+        "ref": "skills:687",
+        "im": 1.0,
+        "lv": null,
+        "im_status": "usable",
+        "lv_status": "not relevant"
+      },
+      {
+        "id": "Skill:2.B.3.j",
+        "key": "2.B.3.j",
+        "label": "Equipment Maintenance",
+        "relation": "requires",
+        "ref": "skills:691",
+        "im": 1.0,
+        "lv": null,
+        "im_status": "usable",
+        "lv_status": "not relevant"
+      },
+      {
+        "id": "Skill:2.B.3.k",
+        "key": "2.B.3.k",
+        "label": "Troubleshooting",
+        "relation": "requires",
+        "ref": "skills:692",
+        "im": 1.0,
+        "lv": null,
+        "im_status": "usable",
+        "lv_status": "not relevant"
+      },
+      {
+        "id": "Skill:2.B.3.l",
+        "key": "2.B.3.l",
+        "label": "Repairing",
+        "relation": "requires",
+        "ref": "skills:693",
+        "im": 1.0,
+        "lv": null,
+        "im_status": "usable",
+        "lv_status": "not relevant"
+      }
+    ],
+    "Tool": [
+      {
+        "id": "Tool:amazon web services aws software",
+        "key": "amazon web services aws software",
+        "label": "Amazon Web Services AWS software",
+        "relation": "uses",
+        "ref": "software_tools:4258",
+        "category": "2.E.6.f",
+        "in_demand": "Y",
+        "hot": "Y"
+      },
+      {
+        "id": "Tool:microsoft azure software",
+        "key": "microsoft azure software",
+        "label": "Microsoft Azure software",
+        "relation": "uses",
+        "ref": "software_tools:4348",
+        "category": "2.E.7.b",
+        "in_demand": "Y",
+        "hot": "Y"
+      },
+      {
+        "id": "Tool:microsoft excel",
+        "key": "microsoft excel",
+        "label": "Microsoft Excel",
+        "relation": "uses",
+        "ref": "software_tools:4351",
+        "category": "2.E.4.i",
+        "in_demand": "Y",
+        "hot": "Y"
+      },
+      {
+        "id": "Tool:microsoft office software",
+        "key": "microsoft office software",
+        "label": "Microsoft Office software",
+        "relation": "uses",
+        "ref": "software_tools:4353",
+        "category": "2.E.1.k",
+        "in_demand": "Y",
+        "hot": "Y"
+      },
+      {
+        "id": "Tool:microsoft power bi",
+        "key": "microsoft power bi",
+        "label": "Microsoft Power BI",
+        "relation": "uses",
+        "ref": "software_tools:4356",
+        "category": "2.E.6.m",
+        "in_demand": "Y",
+        "hot": "Y"
+      },
+      {
+        "id": "Tool:microsoft powerpoint",
+        "key": "microsoft powerpoint",
+        "label": "Microsoft PowerPoint",
+        "relation": "uses",
+        "ref": "software_tools:4358",
+        "category": "2.E.4.f",
+        "in_demand": "Y",
+        "hot": "Y"
+      },
+      {
+        "id": "Tool:oracle cloud software",
+        "key": "oracle cloud software",
+        "label": "Oracle Cloud software",
+        "relation": "uses",
+        "ref": "software_tools:4383",
+        "category": "2.E.11.e",
+        "in_demand": "Y",
+        "hot": "Y"
+      },
+      {
+        "id": "Tool:python",
+        "key": "python",
+        "label": "Python",
+        "relation": "uses",
+        "ref": "software_tools:4408",
+        "category": "2.E.7.e",
+        "in_demand": "Y",
+        "hot": "Y"
+      },
+      {
+        "id": "Tool:r",
+        "key": "r",
+        "label": "R",
+        "relation": "uses",
+        "ref": "software_tools:4411",
+        "category": "2.E.7.e",
+        "in_demand": "Y",
+        "hot": "Y"
+      },
+      {
+        "id": "Tool:reporting software",
+        "key": "reporting software",
+        "label": "Reporting software",
+        "relation": "uses",
+        "ref": "software_tools:4415",
+        "category": "2.E.6.e",
+        "in_demand": "Y",
+        "hot": "N"
+      },
+      {
+        "id": "Tool:sap software",
+        "key": "sap software",
+        "label": "SAP software",
+        "relation": "uses",
+        "ref": "software_tools:4426",
+        "category": "2.E.2.b",
+        "in_demand": "Y",
+        "hot": "Y"
+      },
+      {
+        "id": "Tool:snowflake",
+        "key": "snowflake",
+        "label": "Snowflake",
+        "relation": "uses",
+        "ref": "software_tools:4432",
+        "category": "2.E.6.g",
+        "in_demand": "Y",
+        "hot": "Y"
+      },
+      {
+        "id": "Tool:structured query language sql",
+        "key": "structured query language sql",
+        "label": "Structured query language SQL",
+        "relation": "uses",
+        "ref": "software_tools:4435",
+        "category": "2.E.6.f",
+        "in_demand": "Y",
+        "hot": "Y"
+      },
+      {
+        "id": "Tool:tableau",
+        "key": "tableau",
+        "label": "Tableau",
+        "relation": "uses",
+        "ref": "software_tools:4437",
+        "category": "2.E.6.m",
+        "in_demand": "Y",
+        "hot": "Y"
+      }
+    ],
+    "Knowledge": [
+      {
+        "id": "Knowledge:2.C.3.a",
+        "key": "2.C.3.a",
+        "label": "Computers and Electronics",
+        "relation": "involves",
+        "ref": "knowledge:637",
+        "im": 4.29,
+        "lv": 5.41,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.4.a",
+        "key": "2.C.4.a",
+        "label": "Mathematics",
+        "relation": "involves",
+        "ref": "knowledge:642",
+        "im": 3.82,
+        "lv": 4.67,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.7.a",
+        "key": "2.C.7.a",
+        "label": "English Language",
+        "relation": "involves",
+        "ref": "knowledge:652",
+        "im": 3.77,
+        "lv": 4.41,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.1.a",
+        "key": "2.C.1.a",
+        "label": "Administration and Management",
+        "relation": "involves",
+        "ref": "knowledge:629",
+        "im": 3.14,
+        "lv": 4.14,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.1.e",
+        "key": "2.C.1.e",
+        "label": "Customer and Personal Service",
+        "relation": "involves",
+        "ref": "knowledge:633",
+        "im": 3.1,
+        "lv": 3.76,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.1.c",
+        "key": "2.C.1.c",
+        "label": "Economics and Accounting",
+        "relation": "involves",
+        "ref": "knowledge:631",
+        "im": 3.0,
+        "lv": 3.59,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.9.b",
+        "key": "2.C.9.b",
+        "label": "Communications and Media",
+        "relation": "involves",
+        "ref": "knowledge:660",
+        "im": 2.59,
+        "lv": 2.95,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.6",
+        "key": "2.C.6",
+        "label": "Education and Training",
+        "relation": "involves",
+        "ref": "knowledge:651",
+        "im": 2.5,
+        "lv": 3.32,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.1.d",
+        "key": "2.C.1.d",
+        "label": "Sales and Marketing",
+        "relation": "involves",
+        "ref": "knowledge:632",
+        "im": 2.45,
+        "lv": 3.14,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.1.b",
+        "key": "2.C.1.b",
+        "label": "Administrative",
+        "relation": "involves",
+        "ref": "knowledge:630",
+        "im": 2.43,
+        "lv": 3.64,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.3.c",
+        "key": "2.C.3.c",
+        "label": "Design",
+        "relation": "involves",
+        "ref": "knowledge:639",
+        "im": 2.43,
+        "lv": 2.5,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.3.b",
+        "key": "2.C.3.b",
+        "label": "Engineering and Technology",
+        "relation": "involves",
+        "ref": "knowledge:638",
+        "im": 2.36,
+        "lv": 2.77,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.4.f",
+        "key": "2.C.4.f",
+        "label": "Sociology and Anthropology",
+        "relation": "involves",
+        "ref": "knowledge:647",
+        "im": 2.23,
+        "lv": 2.59,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.4.g",
+        "key": "2.C.4.g",
+        "label": "Geography",
+        "relation": "involves",
+        "ref": "knowledge:648",
+        "im": 2.23,
+        "lv": 3.45,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.4.e",
+        "key": "2.C.4.e",
+        "label": "Psychology",
+        "relation": "involves",
+        "ref": "knowledge:646",
+        "im": 2.18,
+        "lv": 2.41,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.8.b",
+        "key": "2.C.8.b",
+        "label": "Law and Government",
+        "relation": "involves",
+        "ref": "knowledge:658",
+        "im": 2.14,
+        "lv": 2.36,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.1.f",
+        "key": "2.C.1.f",
+        "label": "Personnel and Human Resources",
+        "relation": "involves",
+        "ref": "knowledge:634",
+        "im": 1.91,
+        "lv": 2.23,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.2.a",
+        "key": "2.C.2.a",
+        "label": "Production and Processing",
+        "relation": "involves",
+        "ref": "knowledge:635",
+        "im": 1.75,
+        "lv": 1.57,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.7.d",
+        "key": "2.C.7.d",
+        "label": "History and Archeology",
+        "relation": "involves",
+        "ref": "knowledge:655",
+        "im": 1.73,
+        "lv": 1.77,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.8.a",
+        "key": "2.C.8.a",
+        "label": "Public Safety and Security",
+        "relation": "involves",
+        "ref": "knowledge:657",
+        "im": 1.55,
+        "lv": 1.0,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.9.a",
+        "key": "2.C.9.a",
+        "label": "Telecommunications",
+        "relation": "involves",
+        "ref": "knowledge:659",
+        "im": 1.55,
+        "lv": 1.14,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.7.c",
+        "key": "2.C.7.c",
+        "label": "Fine Arts",
+        "relation": "involves",
+        "ref": "knowledge:654",
+        "im": 1.5,
+        "lv": 1.0,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.7.e",
+        "key": "2.C.7.e",
+        "label": "Philosophy and Theology",
+        "relation": "involves",
+        "ref": "knowledge:656",
+        "im": 1.45,
+        "lv": 1.23,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.7.b",
+        "key": "2.C.7.b",
+        "label": "Foreign Language",
+        "relation": "involves",
+        "ref": "knowledge:653",
+        "im": 1.36,
+        "lv": 0.77,
+        "im_status": "usable",
+        "lv_status": "usable"
+      },
+      {
+        "id": "Knowledge:2.C.10",
+        "key": "2.C.10",
+        "label": "Transportation",
+        "relation": "involves",
+        "ref": "knowledge:661",
+        "im": 1.18,
+        "lv": null,
+        "im_status": "usable",
+        "lv_status": "not relevant"
+      },
+      {
+        "id": "Knowledge:2.C.5.a",
+        "key": "2.C.5.a",
+        "label": "Medicine and Dentistry",
+        "relation": "involves",
+        "ref": "knowledge:649",
+        "im": 1.18,
+        "lv": null,
+        "im_status": "usable",
+        "lv_status": "not relevant"
+      },
+      {
+        "id": "Knowledge:2.C.5.b",
+        "key": "2.C.5.b",
+        "label": "Therapy and Counseling",
+        "relation": "involves",
+        "ref": "knowledge:650",
+        "im": 1.18,
+        "lv": null,
+        "im_status": "usable",
+        "lv_status": "not relevant"
+      },
+      {
+        "id": "Knowledge:2.C.2.b",
+        "key": "2.C.2.b",
+        "label": "Food Production",
+        "relation": "involves",
+        "ref": "knowledge:636",
+        "im": 1.14,
+        "lv": null,
+        "im_status": "usable",
+        "lv_status": "not relevant"
+      },
+      {
+        "id": "Knowledge:2.C.3.d",
+        "key": "2.C.3.d",
+        "label": "Building and Construction",
+        "relation": "involves",
+        "ref": "knowledge:640",
+        "im": 1.14,
+        "lv": null,
+        "im_status": "usable",
+        "lv_status": "not relevant"
+      },
+      {
+        "id": "Knowledge:2.C.3.e",
+        "key": "2.C.3.e",
+        "label": "Mechanical",
+        "relation": "involves",
+        "ref": "knowledge:641",
+        "im": 1.14,
+        "lv": null,
+        "im_status": "usable",
+        "lv_status": "not relevant"
+      },
+      {
+        "id": "Knowledge:2.C.4.b",
+        "key": "2.C.4.b",
+        "label": "Physics",
+        "relation": "involves",
+        "ref": "knowledge:643",
+        "im": 1.09,
+        "lv": null,
+        "im_status": "usable",
+        "lv_status": "not relevant"
+      },
+      {
+        "id": "Knowledge:2.C.4.c",
+        "key": "2.C.4.c",
+        "label": "Chemistry",
+        "relation": "involves",
+        "ref": "knowledge:644",
+        "im": 1.09,
+        "lv": null,
+        "im_status": "usable",
+        "lv_status": "not relevant"
+      },
+      {
+        "id": "Knowledge:2.C.4.d",
+        "key": "2.C.4.d",
+        "label": "Biology",
+        "relation": "involves",
+        "ref": "knowledge:645",
+        "im": 1.09,
+        "lv": null,
+        "im_status": "usable",
+        "lv_status": "not relevant"
+      }
+    ],
+    "Task": [
+      {
+        "id": "Task:16150",
+        "key": "16150",
+        "label": "Generate standard or custom reports summarizing business, financial, or economic data for review by executives, managers, clients, and other stakeholders.",
+        "relation": "performs",
+        "ref": "tasks:430",
+        "im": 4.64,
+        "im_status": "usable",
+        "relevance": 100.0,
+        "relevance_status": "usable"
+      },
+      {
+        "id": "Task:16139",
+        "key": "16139",
+        "label": "Maintain or update business intelligence tools, databases, dashboards, systems, or methods.",
+        "relation": "performs",
+        "ref": "tasks:431",
+        "im": 4.36,
+        "im_status": "usable",
+        "relevance": 100.0,
+        "relevance_status": "usable"
+      },
+      {
+        "id": "Task:16140",
+        "key": "16140",
+        "label": "Manage timely flow of business intelligence information to users.",
+        "relation": "performs",
+        "ref": "tasks:432",
+        "im": 4.19,
+        "im_status": "usable",
+        "relevance": 100.0,
+        "relevance_status": "usable"
+      },
+      {
+        "id": "Task:16134",
+        "key": "16134",
+        "label": "Provide technical support for existing reports, dashboards, or other tools.",
+        "relation": "performs",
+        "ref": "tasks:433",
+        "im": 3.95,
+        "im_status": "usable",
+        "relevance": 95.24,
+        "relevance_status": "usable"
+      },
+      {
+        "id": "Task:16141",
+        "key": "16141",
+        "label": "Identify and analyze industry or geographic trends with business strategy implications.",
+        "relation": "performs",
+        "ref": "tasks:434",
+        "im": 3.86,
+        "im_status": "usable",
+        "relevance": 100.0,
+        "relevance_status": "usable"
+      },
+      {
+        "id": "Task:16142",
+        "key": "16142",
+        "label": "Document specifications for business intelligence or information technology reports, dashboards, or other outputs.",
+        "relation": "performs",
+        "ref": "tasks:435",
+        "im": 3.73,
+        "im_status": "usable",
+        "relevance": 100.0,
+        "relevance_status": "usable"
+      },
+      {
+        "id": "Task:16144",
+        "key": "16144",
+        "label": "Create business intelligence tools or systems, including design of related databases, spreadsheets, or outputs.",
+        "relation": "performs",
+        "ref": "tasks:436",
+        "im": 3.7,
+        "im_status": "usable",
+        "relevance": 95.24,
+        "relevance_status": "usable"
+      },
+      {
+        "id": "Task:16146",
+        "key": "16146",
+        "label": "Collect business intelligence data from available industry reports, public information, field reports, or purchased sources.",
+        "relation": "performs",
+        "ref": "tasks:437",
+        "im": 3.68,
+        "im_status": "usable",
+        "relevance": 100.0,
+        "relevance_status": "usable"
+      },
+      {
+        "id": "Task:16143",
+        "key": "16143",
+        "label": "Disseminate information regarding tools, reports, or metadata enhancements.",
+        "relation": "performs",
+        "ref": "tasks:438",
+        "im": 3.65,
+        "im_status": "usable",
+        "relevance": 95.24,
+        "relevance_status": "usable"
+      },
+      {
+        "id": "Task:16145",
+        "key": "16145",
+        "label": "Conduct or coordinate tests to ensure that intelligence is consistent with defined needs.",
+        "relation": "performs",
+        "ref": "tasks:439",
+        "im": 3.64,
+        "im_status": "usable",
+        "relevance": 100.0,
+        "relevance_status": "usable"
+      },
+      {
+        "id": "Task:16149",
+        "key": "16149",
+        "label": "Synthesize current business intelligence or trend data to support recommendations for action.",
+        "relation": "performs",
+        "ref": "tasks:440",
+        "im": 3.59,
+        "im_status": "usable",
+        "relevance": 100.0,
+        "relevance_status": "usable"
+      },
+      {
+        "id": "Task:16148",
+        "key": "16148",
+        "label": "Analyze competitive market strategies through analysis of related product, market, or share trends.",
+        "relation": "performs",
+        "ref": "tasks:441",
+        "im": 3.58,
+        "im_status": "usable",
+        "relevance": 86.36,
+        "relevance_status": "usable"
+      },
+      {
+        "id": "Task:16136",
+        "key": "16136",
+        "label": "Identify or monitor current and potential customers, using business intelligence tools.",
+        "relation": "performs",
+        "ref": "tasks:442",
+        "im": 3.47,
+        "im_status": "usable",
+        "relevance": 86.36,
+        "relevance_status": "usable"
+      },
+      {
+        "id": "Task:16138",
+        "key": "16138",
+        "label": "Communicate with customers, competitors, suppliers, professional organizations, or others to stay abreast of industry or business trends.",
+        "relation": "performs",
+        "ref": "tasks:443",
+        "im": 3.43,
+        "im_status": "usable",
+        "relevance": 95.45,
+        "relevance_status": "usable"
+      },
+      {
+        "id": "Task:16135",
+        "key": "16135",
+        "label": "Maintain library of model documents, templates, or other reusable knowledge assets.",
+        "relation": "performs",
+        "ref": "tasks:444",
+        "im": 3.41,
+        "im_status": "usable",
+        "relevance": 100.0,
+        "relevance_status": "usable"
+      },
+      {
+        "id": "Task:16137",
+        "key": "16137",
+        "label": "Create or review technical design documentation to ensure the accurate development of reporting solutions.",
+        "relation": "performs",
+        "ref": "tasks:445",
+        "im": 3.36,
+        "im_status": "usable",
+        "relevance": 100.0,
+        "relevance_status": "usable"
+      },
+      {
+        "id": "Task:16147",
+        "key": "16147",
+        "label": "Analyze technology trends to identify markets for future product development or to improve sales of existing products.",
+        "relation": "performs",
+        "ref": "tasks:446",
+        "im": 3.22,
+        "im_status": "usable",
+        "relevance": 81.82,
+        "relevance_status": "usable"
+      }
+    ],
+    "Education": [
+      {
+        "id": "Education:RL-1",
+        "key": "RL-1",
+        "label": "RL 1",
+        "relation": "education",
+        "ref": "education:230",
+        "scale": "RL",
+        "description": "Less than a High School Diploma",
+        "percentage": 0.0,
+        "status": "usable",
+        "date": "2024-08"
+      },
+      {
+        "id": "Education:RL-2",
+        "key": "RL-2",
+        "label": "RL 2",
+        "relation": "education",
+        "ref": "education:231",
+        "scale": "RL",
+        "description": "High School Diploma or the equivalent (such as a GED)",
+        "percentage": 0.0,
+        "status": "usable",
+        "date": "2024-08"
+      },
+      {
+        "id": "Education:RL-3",
+        "key": "RL-3",
+        "label": "RL 3",
+        "relation": "education",
+        "ref": "education:232",
+        "scale": "RL",
+        "description": "Post-Secondary Certificate",
+        "percentage": 0.0,
+        "status": "usable",
+        "date": "2024-08"
+      },
+      {
+        "id": "Education:RL-4",
+        "key": "RL-4",
+        "label": "RL 4",
+        "relation": "education",
+        "ref": "education:233",
+        "scale": "RL",
+        "description": "Some College Courses",
+        "percentage": 0.0,
+        "status": "usable",
+        "date": "2024-08"
+      },
+      {
+        "id": "Education:RL-5",
+        "key": "RL-5",
+        "label": "RL 5",
+        "relation": "education",
+        "ref": "education:234",
+        "scale": "RL",
+        "description": "Associate's Degree or other 2-year degree",
+        "percentage": 4.55,
+        "status": "usable",
+        "date": "2024-08"
+      },
+      {
+        "id": "Education:RL-6",
+        "key": "RL-6",
+        "label": "RL 6",
+        "relation": "education",
+        "ref": "education:235",
+        "scale": "RL",
+        "description": "Bachelor's Degree",
+        "percentage": 68.18,
+        "status": "usable",
+        "date": "2024-08"
+      },
+      {
+        "id": "Education:RL-7",
+        "key": "RL-7",
+        "label": "RL 7",
+        "relation": "education",
+        "ref": "education:236",
+        "scale": "RL",
+        "description": "Post-Baccalaureate Certificate",
+        "percentage": 4.55,
+        "status": "usable",
+        "date": "2024-08"
+      },
+      {
+        "id": "Education:RL-8",
+        "key": "RL-8",
+        "label": "RL 8",
+        "relation": "education",
+        "ref": "education:237",
+        "scale": "RL",
+        "description": "Master's Degree",
+        "percentage": 22.73,
+        "status": "usable",
+        "date": "2024-08"
+      },
+      {
+        "id": "Education:RL-9",
+        "key": "RL-9",
+        "label": "RL 9",
+        "relation": "education",
+        "ref": "education:238",
+        "scale": "RL",
+        "description": "Post-Master's Certificate",
+        "percentage": 0.0,
+        "status": "usable",
+        "date": "2024-08"
+      },
+      {
+        "id": "Education:RL-10",
+        "key": "RL-10",
+        "label": "RL 10",
+        "relation": "education",
+        "ref": "education:239",
+        "scale": "RL",
+        "description": "First Professional Degree - awarded for completion of a program that: requires at least 2 years of college work before entrance into the program, includes a total of at least 6 academic years of work to complete, and provides all remaining academic requirements to begin practice in a profession.",
+        "percentage": 0.0,
+        "status": "usable",
+        "date": "2024-08"
+      },
+      {
+        "id": "Education:RL-11",
+        "key": "RL-11",
+        "label": "RL 11",
+        "relation": "education",
+        "ref": "education:240",
+        "scale": "RL",
+        "description": "Doctoral Degree",
+        "percentage": 0.0,
+        "status": "usable",
+        "date": "2024-08"
+      },
+      {
+        "id": "Education:RL-12",
+        "key": "RL-12",
+        "label": "RL 12",
+        "relation": "education",
+        "ref": "education:241",
+        "scale": "RL",
+        "description": "Post-Doctoral Training",
+        "percentage": 0.0,
+        "status": "usable",
+        "date": "2024-08"
+      },
+      {
+        "id": "Education:2.D.4.a",
+        "key": "2.D.4.a",
+        "label": "Job-Related Professional Certification",
+        "relation": "education",
+        "ref": "education_certifications:19",
+        "scale": "IM",
+        "im": 1.82,
+        "status": "usable",
+        "date": "2024-08"
+      }
+    ]
+  },
+  "Q2": {
+    "selected": [
+      "CS0501",
+      "CS1501",
+      "CS2501",
+      "EST2501",
+      "MATH1205",
+      "MATH1207",
+      "SE1301",
+      "SE2301",
+      "SE2302",
+      "SE2303",
+      "SE2321",
+      "SE2322",
+      "SE2324",
+      "SE3307",
+      "SE3308",
+      "SE3309",
+      "SE3331",
+      "SE3332",
+      "SE3336",
+      "SE3353",
+      "SE3354"
+    ],
+    "excluded": {
+      "CS0501": "补充材料待核",
+      "EST2501": "补充材料待核",
+      "MATH1205": "补充材料待核",
+      "SE1301": "补充材料待核",
+      "SE2301": "待核实",
+      "SE2302": "待核实",
+      "SE2321": "补充材料待核",
+      "SE2322": "补充材料待核",
+      "SE2324": "补充材料待核",
+      "SE3307": "待核实",
+      "SE3308": "待核实",
+      "SE3309": "待核实",
+      "SE3331": "补充材料待核",
+      "SE3332": "补充材料待核",
+      "SE3336": "补充材料待核",
+      "SE3353": "补充材料待核",
+      "SE3354": "待核实"
+    },
+    "covered": {
+      "Skill": {
+        "Skill:2.A.2.a": [
+          "CS2501",
+          "MATH1207"
+        ],
+        "Skill:2.A.1.c": [
+          "SE2303"
+        ],
+        "Skill:2.A.1.e": [
+          "CS2501",
+          "MATH1207"
+        ],
+        "Skill:2.B.2.i": [
+          "MATH1207"
+        ],
+        "Skill:2.B.1.b": [
+          "SE2303"
+        ],
+        "Skill:2.B.3.e": [
+          "CS1501",
+          "SE2303"
+        ],
+        "Skill:2.B.3.m": [
+          "SE2303"
+        ]
+      },
+      "Tool": {},
+      "Knowledge": {
+        "Knowledge:2.C.3.a": [
+          "CS1501",
+          "SE2303"
+        ],
+        "Knowledge:2.C.4.a": [
+          "CS2501",
+          "MATH1207"
+        ],
+        "Knowledge:2.C.3.b": [
+          "SE2303"
+        ]
+      }
+    },
+    "missing": {
+      "Skill": [
+        "Skill:2.A.1.a",
+        "Skill:2.A.1.b",
+        "Skill:2.A.1.d",
+        "Skill:2.A.2.b",
+        "Skill:2.B.4.e",
+        "Skill:2.A.2.d",
+        "Skill:2.B.4.g",
+        "Skill:2.B.4.h",
+        "Skill:2.B.5.a",
+        "Skill:2.A.2.c",
+        "Skill:2.B.1.e",
+        "Skill:2.B.1.a",
+        "Skill:2.B.1.c",
+        "Skill:2.B.1.f",
+        "Skill:2.B.1.d",
+        "Skill:2.B.5.d",
+        "Skill:2.B.3.a",
+        "Skill:2.B.5.b",
+        "Skill:2.B.3.g",
+        "Skill:2.B.5.c",
+        "Skill:2.A.1.f",
+        "Skill:2.B.3.b",
+        "Skill:2.B.3.h",
+        "Skill:2.B.3.c",
+        "Skill:2.B.3.d",
+        "Skill:2.B.3.j",
+        "Skill:2.B.3.k",
+        "Skill:2.B.3.l"
+      ],
+      "Tool": [
+        "Tool:amazon web services aws software",
+        "Tool:microsoft azure software",
+        "Tool:microsoft excel",
+        "Tool:microsoft office software",
+        "Tool:microsoft power bi",
+        "Tool:microsoft powerpoint",
+        "Tool:oracle cloud software",
+        "Tool:python",
+        "Tool:r",
+        "Tool:reporting software",
+        "Tool:sap software",
+        "Tool:snowflake",
+        "Tool:structured query language sql",
+        "Tool:tableau"
+      ],
+      "Knowledge": [
+        "Knowledge:2.C.7.a",
+        "Knowledge:2.C.1.a",
+        "Knowledge:2.C.1.e",
+        "Knowledge:2.C.1.c",
+        "Knowledge:2.C.9.b",
+        "Knowledge:2.C.6",
+        "Knowledge:2.C.1.d",
+        "Knowledge:2.C.1.b",
+        "Knowledge:2.C.3.c",
+        "Knowledge:2.C.4.f",
+        "Knowledge:2.C.4.g",
+        "Knowledge:2.C.4.e",
+        "Knowledge:2.C.8.b",
+        "Knowledge:2.C.1.f",
+        "Knowledge:2.C.2.a",
+        "Knowledge:2.C.7.d",
+        "Knowledge:2.C.8.a",
+        "Knowledge:2.C.9.a",
+        "Knowledge:2.C.7.c",
+        "Knowledge:2.C.7.e",
+        "Knowledge:2.C.7.b",
+        "Knowledge:2.C.10",
+        "Knowledge:2.C.5.a",
+        "Knowledge:2.C.5.b",
+        "Knowledge:2.C.2.b",
+        "Knowledge:2.C.3.d",
+        "Knowledge:2.C.3.e",
+        "Knowledge:2.C.4.b",
+        "Knowledge:2.C.4.c",
+        "Knowledge:2.C.4.d"
+      ]
+    },
+    "unknown": []
+  },
+  "Q3": [
+    {
+      "kind": "Course",
+      "key": "AI3613",
+      "label": "数据库原理",
+      "requirement": "交叉选修",
+      "module": "交叉模块课程组",
+      "status": "课程组材料",
+      "source": "课程组",
+      "ref": "courses:2",
+      "evidence": "SQL: Part (I)…Design Theory (I)…Query Processing (I)…Query Optimization",
+      "locator": "2024 春，3 月至 5 月讲授安排",
+      "url": "https://basics.sjtu.edu.cn/~qyin/teaching/db2024/index.html",
+      "plan": "https://mentor.sjtu.edu.cn/jwc/plans/view/161DAD0CE06506A8E065F8163EE1DCCC/?list_college=&list_grade=2024&list_keyword=&list_page=2",
+      "credits": 2.0,
+      "term": "—",
+      "matches": [
+        {
+          "id": "Skill:2.B.4.g",
+          "label": "Systems Analysis",
+          "occupation_edge": {
+            "relation": "requires",
+            "ref": "skills:696",
+            "im": 3.12,
+            "lv": 3.75,
+            "im_status": "usable",
+            "lv_status": "usable"
+          },
+          "course_edge": {
+            "relation": "develops",
+            "ref": "course_skills:3",
+            "rationale": "分析查询执行与优化的关系",
+            "review": "待独立标注",
+            "review_ref": "review_comparison:3"
+          }
+        },
+        {
+          "id": "Tool:structured query language sql",
+          "label": "Structured query language SQL",
+          "occupation_edge": {
+            "relation": "uses",
+            "ref": "software_tools:4435",
+            "category": "2.E.6.f",
+            "in_demand": "Y",
+            "hot": "Y"
+          },
+          "course_edge": {
+            "relation": "mentions",
+            "ref": "course_tools:2",
+            "context": "讲授主题，未核实上机考核",
+            "mention": "SQL"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Course",
+      "key": "CS3312",
+      "label": "计算机系统安全",
+      "requirement": "交叉选修",
+      "module": "交叉模块课程组",
+      "status": "课程组材料",
+      "source": "课程组",
+      "ref": "courses:6",
+      "evidence": "从计算机系统的底层原理出发观察和刨析安全问题…系统架构的安全机制与威胁",
+      "locator": "GoSecStar，课程简介",
+      "url": "https://gosec.sjtu.edu.cn/gosecstar",
+      "plan": "https://mentor.sjtu.edu.cn/jwc/plans/view/161DAD0CE06506A8E065F8163EE1DCCC/?list_college=&list_grade=2024&list_keyword=&list_page=2",
+      "credits": 3.0,
+      "term": "—",
+      "matches": [
+        {
+          "id": "Skill:2.B.4.g",
+          "label": "Systems Analysis",
+          "occupation_edge": {
+            "relation": "requires",
+            "ref": "skills:696",
+            "im": 3.12,
+            "lv": 3.75,
+            "im_status": "usable",
+            "lv_status": "usable"
+          },
+          "course_edge": {
+            "relation": "develops",
+            "ref": "course_skills:9",
+            "rationale": "分析架构与安全的关系",
+            "review": "待独立标注",
+            "review_ref": "review_comparison:10"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Course",
+      "key": "CS3319",
+      "label": "数据科学基础",
+      "requirement": "交叉选修",
+      "module": "交叉模块课程组",
+      "status": "课程组材料",
+      "source": "课程组",
+      "ref": "courses:8",
+      "evidence": "相关分析、回归分析…假设与推理…强调动手实践能力的培养…Python编程、数据库及SQL语言",
+      "locator": "2026–27 秋，教师主页课程介绍",
+      "url": "https://faculty.sjtu.edu.cn/zhengweilong/zh_CN/skxx/597373/content/415964.htm",
+      "plan": "https://mentor.sjtu.edu.cn/jwc/plans/view/161DAD0CE06506A8E065F8163EE1DCCC/?list_college=&list_grade=2024&list_keyword=&list_page=2",
+      "credits": 3.0,
+      "term": "—",
+      "matches": [
+        {
+          "id": "Tool:python",
+          "label": "Python",
+          "occupation_edge": {
+            "relation": "uses",
+            "ref": "software_tools:4408",
+            "category": "2.E.7.e",
+            "in_demand": "Y",
+            "hot": "Y"
+          },
+          "course_edge": {
+            "relation": "mentions",
+            "ref": "course_tools:4",
+            "context": "课程介绍明确列出，未核实查询难度",
+            "mention": "Python"
+          }
+        },
+        {
+          "id": "Tool:structured query language sql",
+          "label": "Structured query language SQL",
+          "occupation_edge": {
+            "relation": "uses",
+            "ref": "software_tools:4435",
+            "category": "2.E.6.f",
+            "in_demand": "Y",
+            "hot": "Y"
+          },
+          "course_edge": {
+            "relation": "mentions",
+            "ref": "course_tools:5",
+            "context": "课程介绍明确列出，未核实查询难度",
+            "mention": "SQL"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Course",
+      "key": "CS3611",
+      "label": "计算机网络",
+      "requirement": "交叉选修",
+      "module": "交叉模块课程组",
+      "status": "课程组材料",
+      "source": "课程组",
+      "ref": "courses:10",
+      "evidence": "analyze and design protocols and algorithms…getting familiar with Wireshark, Mininet, socket programming",
+      "locator": "2025 春，Course Description 及 Lab Assignments",
+      "url": "https://www.cs.sjtu.edu.cn/~jinhaiming/cs3611sp25/",
+      "plan": "https://mentor.sjtu.edu.cn/jwc/plans/view/161DAD0CE06506A8E065F8163EE1DCCC/?list_college=&list_grade=2024&list_keyword=&list_page=2",
+      "credits": 4.0,
+      "term": "—",
+      "matches": [
+        {
+          "id": "Skill:2.B.4.g",
+          "label": "Systems Analysis",
+          "occupation_edge": {
+            "relation": "requires",
+            "ref": "skills:696",
+            "im": 3.12,
+            "lv": 3.75,
+            "im_status": "usable",
+            "lv_status": "usable"
+          },
+          "course_edge": {
+            "relation": "develops",
+            "ref": "course_skills:18",
+            "rationale": "分析协议运行",
+            "review": "待独立标注",
+            "review_ref": "review_comparison:19"
+          }
+        },
+        {
+          "id": "Knowledge:2.C.9.a",
+          "label": "Telecommunications",
+          "occupation_edge": {
+            "relation": "involves",
+            "ref": "knowledge:659",
+            "im": 1.55,
+            "lv": 1.14,
+            "im_status": "usable",
+            "lv_status": "usable"
+          },
+          "course_edge": {
+            "relation": "covers",
+            "ref": "course_knowledge:14",
+            "rationale": "网络传输与通信协议（分析网络协议，完成套接字编程和抓包实验）"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Course",
+      "key": "CS4302",
+      "label": "并行与分布式程序设计",
+      "requirement": "交叉选修",
+      "module": "交叉模块课程组",
+      "status": "课程组材料",
+      "source": "课程组",
+      "ref": "courses:11",
+      "evidence": "MPI程序设计、OpenMP程序设计、Pthread程序设计、CUDA程序设计、Hadoop分布式程序设计…并行体系结构",
+      "locator": "2023–24 秋，教师主页课程介绍",
+      "url": "https://faculty.sjtu.edu.cn/songzhuoran/zh_CN/skxx/579854/content/386507.htm",
+      "plan": "https://mentor.sjtu.edu.cn/jwc/plans/view/161DAD0CE06506A8E065F8163EE1DCCC/?list_college=&list_grade=2024&list_keyword=&list_page=2",
+      "credits": 3.0,
+      "term": "—",
+      "matches": [
+        {
+          "id": "Skill:2.B.4.g",
+          "label": "Systems Analysis",
+          "occupation_edge": {
+            "relation": "requires",
+            "ref": "skills:696",
+            "im": 3.12,
+            "lv": 3.75,
+            "im_status": "usable",
+            "lv_status": "usable"
+          },
+          "course_edge": {
+            "relation": "develops",
+            "ref": "course_skills:21",
+            "rationale": "分析编程方法与体系结构的匹配",
+            "review": "待独立标注",
+            "review_ref": "review_comparison:21"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Course",
+      "key": "SE3355",
+      "label": "编译原理与技术",
+      "requirement": "方向限选",
+      "module": "A组-系统软件",
+      "status": "课程组材料",
+      "source": "课程组",
+      "ref": "courses:36",
+      "evidence": "新建一个项目…GNU/Linux 平台上进行测试…基础 Docker 环境…为设计需求中的每个具体功能点自行设计测试用例…使用 Git 版本控制系统管理你的项目源码",
+      "locator": "2026 实验开发指南，测试环境及符合性清单",
+      "url": "https://ipads.sjtu.edu.cn/courses/compilers/labs/tutorial.html",
+      "plan": "https://mentor.sjtu.edu.cn/jwc/plans/view/161DAD0CE06506A8E065F8163EE1DCCC/?list_college=&list_grade=2024&list_keyword=&list_page=2",
+      "credits": 4.0,
+      "term": "第3学年 秋季",
+      "matches": [
+        {
+          "id": "Skill:2.B.3.a",
+          "label": "Operations Analysis",
+          "occupation_edge": {
+            "relation": "requires",
+            "ref": "skills:684",
+            "im": 1.88,
+            "lv": 1.62,
+            "im_status": "usable",
+            "lv_status": "usable"
+          },
+          "course_edge": {
+            "relation": "develops",
+            "ref": "course_skills:60",
+            "rationale": "把设计要求拆成可测功能",
+            "review": "待独立标注",
+            "review_ref": "review_comparison:58"
+          }
+        }
+      ]
+    }
+  ]
+}

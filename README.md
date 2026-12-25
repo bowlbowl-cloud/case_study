@@ -10,19 +10,22 @@ case_study/
 ├── README.md
 ├── O_NET_raw_data/
 ├── course_sources/
+├── knowledge_graph/             # 任务 C 本体、构图、查询与报告
 ├── selected_occupations.csv
 └── processed_data/
     ├── O_NET_processed_data/    # 任务 A
     │   ├── business_data/
     │   ├── analysis_audit/
     │   └── figures/
-    └── course_data/             # 任务 B
+    ├── course_data/             # 任务 B
+    └── knowledge_graph/         # 任务 C
 ```
 
-**直接使用数据**　任务 A、B 的成果分别存放在 [`processed_data/`](processed_data/) 下的两个同级目录中。拉取仓库后即可使用，无需安装 Python 或运行 Notebook。
+**直接使用数据**　任务 A、B、C 的成果分别存放在 [`processed_data/`](processed_data/) 下的三个同级目录中。拉取仓库后即可查看，无需安装 Python 或运行 Notebook。
 
 - **任务 A** · [`O_NET_processed_data/`](processed_data/O_NET_processed_data/) · [O_NET已处理数据表](processed_data/O_NET_processed_data/business_data/) · [分析与审计表](processed_data/O_NET_processed_data/analysis_audit/) · [数据分析可视化图表](processed_data/O_NET_processed_data/figures/)
 - **任务 B** · [课程与招聘数据及图表（`course_data/`）](processed_data/course_data/)
+- **任务 C** · [本体、字段对照与查询推理报告](knowledge_graph/) · [图谱和校验结果](processed_data/knowledge_graph/) · [答辩小图](processed_data/knowledge_graph/case.png)
 
 **复现或更新分析**　任务 A、B 共用 [case_study.ipynb](case_study.ipynb)。修改输入数据或标注后，按下文步骤重跑相应部分，更新对应的输出文件。
 
@@ -91,27 +94,46 @@ A 独立查阅 review_materials.csv 和任务 A 技能词表，在 [review_A.csv
 
 
 
-## 三、后续工作
+## 三、任务 C：本体与知识图谱（已完成）
 
-### 任务 C：领域本体设计与知识图谱构建
+基于 A、B 的 CSV 构建 9 类实体、12 种关系的有向图，共 1,641 个节点、6,777 条边。查询示例从商业智能分析师的 SQL 需求找到 AI3613 和 CS3319，并保留课程原文和证据位置。[本体及 SHACL 规则](knowledge_graph/ontology.ttl) · [三个查询的完整输出](processed_data/knowledge_graph/queries.json) · [字段映射及推理说明](knowledge_graph/README.md)
 
-基于任务 A、B 整理的数据，设计一个小型领域本体或概念知识模型，构建知识图谱。
+### D 调用已有图谱
 
-重点考虑以下实体关系：
+在项目根目录运行 `python -m pip install "networkx>=3,<4"`。加载 [nodes.jsonl](processed_data/knowledge_graph/nodes.jsonl)、[edges.jsonl](processed_data/knowledge_graph/edges.jsonl) 和 [manifest.json](processed_data/knowledge_graph/manifest.json) 即可查询。Streamlit 可缓存一次 `load_graph()`。
 
-- 职业方向 → 包含 → 职业
-- 职业 → 需要 → 技能
-- 职业 → 使用 → 软件工具
-- 职业 → 涉及 → 知识领域
-- 职业 → 执行 → 工作任务
-- 职业 → 具有 → 教育要求
-- 课程 → 培养 → 技能
-- 课程 → 使用 → 软件工具
-- 课程 → 涵盖 → 知识领域
+```python
+from knowledge_graph import load_graph, requirements, gaps, recommend
 
-保留职业与技能、知识领域之间的重要度（IM）和水平（LV）等关系属性，以及职业与软件工具之间的需求标记（In Demand），为后续差距分析与决策支持提供依据。
+graph = load_graph()
+soc = "15-2051.01"
+facts = requirements(graph, soc, in_demand_only=True)
+before = gaps(graph, soc, in_demand_only=True)
+choices = recommend(graph, soc, in_demand_only=True)
+for course in choices:
+    print(course["key"], course["label"], course["evidence"], course["url"])
+    print([match["label"] for match in course["matches"]])
+selected = before["selected"] + ["AI3613"]
+after = gaps(graph, soc, selected, in_demand_only=True)
+print(after["covered"]["Tool"], after["missing"]["Tool"])
+```
 
-### 任务 D：差距分析与决策支持技术演示
+三次调用应使用相同工具范围。默认取全部工具，示例用 `in_demand_only=True` 只取高需求项。`gaps` 和 `recommend` 的第三个参数为完整已选课号列表，省略时取必修，空列表代表尚未修课。默认仅计课程组材料，可传 `include_supplement=True` 比较补充材料。课程目录在 `graph.graph["courses"]`，待核实课程保留在目录中。
+
+`covered` 按能力 ID 去重，值为课程编号列表。`missing` 给出未覆盖 ID，`excluded` 说明哪些课程因证据不足未计入。工具覆盖按唯一工具计数，通用技能可按 `facts["Skill"]` 中可用的 `im` 加权。知识领域单列。每个候选的 `matches` 含职业边和课程边，展示时保留工具语境、技能复核状态及课程选修限制。
+
+### 更新图谱与复现
+
+当 A 或 B 改动数据时，先运行 Notebook 的对应部分，再从仓库根目录执行以下命令。最后一条绘制固定案例，需中文字体。回归测试对应当前提交的数据，换版时应复核示例预期。
+
+```bash
+python -m pip install "networkx>=3,<4" "rdflib>=7.1,<8" "pyshacl>=0.30,<0.32" matplotlib
+python -m knowledge_graph.build
+python -m unittest knowledge_graph.test_queries
+python -m knowledge_graph.figure
+```
+
+## 四、任务 D：差距分析与决策支持技术演示
 
 基于知识图谱设计并实现可交互的查询与分析页面，重点考虑以下功能：
 

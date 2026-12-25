@@ -1,0 +1,39 @@
+@prefix kg: <urn:case-study:> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+kg:Direction a rdfs:Class ; rdfs:label "职业方向"@zh .
+kg:Occupation a rdfs:Class ; rdfs:label "职业"@zh .
+kg:Task a rdfs:Class ; rdfs:label "工作任务"@zh .
+kg:Skill a rdfs:Class ; rdfs:label "通用技能"@zh .
+kg:Tool a rdfs:Class ; rdfs:label "软件工具"@zh .
+kg:Knowledge a rdfs:Class ; rdfs:label "知识领域"@zh .
+kg:Education a rdfs:Class ; rdfs:label "教育与证书要求"@zh .
+kg:Course a rdfs:Class ; rdfs:label "课程"@zh .
+kg:Posting a rdfs:Class ; rdfs:label "招聘样本"@zh .
+
+kg:includes a rdf:Property ; rdfs:domain kg:Direction ; rdfs:range kg:Occupation ; rdfs:label "包含"@zh .
+kg:performs a rdf:Property ; rdfs:domain kg:Occupation ; rdfs:range kg:Task ; rdfs:label "执行"@zh .
+kg:requires a rdf:Property ; rdfs:domain kg:Occupation ; rdfs:range kg:Skill ; rdfs:label "需要"@zh .
+kg:uses a rdf:Property ; rdfs:domain kg:Occupation ; rdfs:range kg:Tool ; rdfs:label "使用"@zh .
+kg:involves a rdf:Property ; rdfs:domain kg:Occupation ; rdfs:range kg:Knowledge ; rdfs:label "涉及"@zh .
+kg:education a rdf:Property ; rdfs:domain kg:Occupation ; rdfs:range kg:Education ; rdfs:label "教育与证书要求"@zh .
+kg:develops a rdf:Property ; rdfs:domain kg:Course ; rdfs:range kg:Skill ; rdfs:label "培养"@zh .
+kg:mentions a rdf:Property ; rdfs:domain kg:Course ; rdfs:range kg:Tool ; rdfs:label "提及或使用"@zh .
+kg:covers a rdf:Property ; rdfs:domain kg:Course ; rdfs:range kg:Knowledge ; rdfs:label "涵盖"@zh .
+kg:mapsTo a rdf:Property ; rdfs:domain kg:Posting ; rdfs:range kg:Occupation ; rdfs:label "对应"@zh .
+kg:citesSkill a rdf:Property ; rdfs:domain kg:Posting ; rdfs:range kg:Skill ; rdfs:label "提及技能"@zh .
+kg:citesTool a rdf:Property ; rdfs:domain kg:Posting ; rdfs:range kg:Tool ; rdfs:label "提及工具"@zh .
+
+kg:OccupationShape a sh:NodeShape ; sh:targetClass kg:Occupation ;
+    sh:property [ sh:path kg:code ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^[0-9]{2}-[0-9]{4}[.][0-9]{2}$" ] ;
+    sh:property [ sh:path [ sh:inversePath kg:includes ] ; sh:class kg:Direction ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+kg:CourseEvidenceShape a sh:NodeShape ;
+    sh:targetSubjectsOf kg:develops, kg:mentions, kg:covers ;
+    sh:property [ sh:path kg:evidence ; sh:minCount 1 ; sh:minLength 1 ] ;
+    sh:property [ sh:path kg:sourceURL ; sh:minCount 1 ; sh:pattern "^https?://" ] .
+
+kg:PostingShape a sh:NodeShape ; sh:targetClass kg:Posting ;
+    sh:property [ sh:path kg:mapsTo ; sh:class kg:Occupation ; sh:minCount 1 ; sh:maxCount 1 ] .
